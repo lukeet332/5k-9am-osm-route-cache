@@ -36,9 +36,9 @@
   "trace_m": null
  },
  "aberbeeg": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.711165,
   "lon": -3.144286,
   "long": "Aberbeeg parkrun",
@@ -48,9 +48,9 @@
   "trace_m": null
  },
  "aberdare": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.718796,
   "lon": -3.460089,
   "long": "Aberdare parkrun",
@@ -72,9 +72,9 @@
   "trace_m": null
  },
  "aberfields": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.614631,
   "lon": -3.538198,
   "long": "Aberfields parkrun",
@@ -96,9 +96,9 @@
   "trace_m": null
  },
  "abingdon": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.667957,
   "lon": -1.277429,
   "long": "Abingdon parkrun",
@@ -735,9 +735,9 @@
   "trace_m": 5012
  },
  "aruwrittle": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.73677,
   "lon": 0.422687,
   "long": "ARU Writtle parkrun",
@@ -1299,9 +1299,9 @@
   "trace_m": null
  },
  "barclay": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.759056,
   "lon": -0.019442,
   "long": "Barclay parkrun",
@@ -2002,9 +2002,9 @@
   "trace_m": null
  },
  "berkeleygreen": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.690962,
   "lon": -2.497513,
   "long": "Berkeley Green parkrun",
@@ -2195,9 +2195,9 @@
   "trace_m": null
  },
  "bigbay": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.792113,
   "lon": 18.456388,
   "long": "Big Bay parkrun",
@@ -2219,9 +2219,9 @@
   "trace_m": null
  },
  "billericay": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.632966,
   "lon": 0.417446,
   "long": "Billericay parkrun",
@@ -2963,9 +2963,9 @@
   "trace_m": null
  },
  "breedevalley": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.631633,
   "lon": 19.436541,
   "long": "Breede Valley parkrun",
@@ -2987,13 +2987,13 @@
   "trace_m": null
  },
  "brentwood": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 4749,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.622582,
   "lon": 0.266879,
   "long": "Brentwood parkrun",
-  "source": "osm_9am_trace_doubled_offdist",
+  "source": "osm_9am_trace_x3_offdist",
   "status": "failed",
   "trace_date": "2026-08-29",
   "trace_m": 1583
@@ -3594,13 +3594,13 @@
   "status": "failed"
  },
  "burnhamoncrouch": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 5488,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.627409,
   "lon": 0.810923,
   "long": "Burnham-on-Crouch parkrun",
-  "source": "osm_9am_trace_doubled_offdist",
+  "source": "osm_9am_trace_x2_offdist",
   "status": "failed",
   "trace_date": "2026-07-11",
   "trace_m": 2744
@@ -4210,9 +4210,9 @@
   "trace_m": null
  },
  "cassiobury": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.657677,
   "lon": -0.406335,
   "long": "Cassiobury parkrun",
@@ -4651,14 +4651,14 @@
   "trace_m": null
  },
  "chelmsfordcentral": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 4435,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.732577,
   "lon": 0.464945,
   "long": "Chelmsford Central parkrun",
   "relation_m": 6172,
-  "source": "osm_9am_trace_doubled_offdist",
+  "source": "osm_9am_trace_x2_offdist",
   "status": "failed",
   "trace_date": "2023-03-25",
   "trace_m": 2217
@@ -4928,9 +4928,9 @@
   "trace_m": null
  },
  "churchmead": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.667191,
   "lon": -0.614472,
   "long": "Church Mead parkrun",
@@ -6199,9 +6199,9 @@
   "trace_m": null
  },
  "cwmbran": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.640709,
   "lon": -3.007679,
   "long": "Cwmbran parkrun",
@@ -6211,9 +6211,9 @@
   "trace_m": null
  },
  "cycleroute43ystalyfera": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.755941,
   "lon": -3.789728,
   "long": "Cycle Route 43 parkrun, Ystalyfera",
@@ -7248,9 +7248,9 @@
   "trace_m": null
  },
  "durbanville": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.801551,
   "lon": 18.621833,
   "long": "Durbanville parkrun",
@@ -9028,9 +9028,9 @@
   "trace_m": null
  },
  "gadebridge": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.758909,
   "lon": -0.473542,
   "long": "Gadebridge parkrun",
@@ -9543,9 +9543,9 @@
   "trace_m": null
  },
  "gnoll": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.661114,
   "lon": -3.788616,
   "long": "Gnoll parkrun",
@@ -10188,9 +10188,9 @@
   "trace_m": null
  },
  "grovelands": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.633076,
   "lon": -0.113769,
   "long": "Grovelands parkrun, Enfield",
@@ -10279,9 +10279,9 @@
   "trace_m": null
  },
  "gunpowder": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.676037,
   "lon": -0.000831,
   "long": "Gunpowder parkrun",
@@ -10604,9 +10604,9 @@
   "trace_m": null
  },
  "harcourthill": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.739369,
   "lon": -1.295191,
   "long": "Harcourt Hill parkrun",
@@ -11612,9 +11612,9 @@
   "trace_m": null
  },
  "holywellkinggeorgevplayingfields": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.641774,
   "lon": -0.416964,
   "long": "Holywell King George V Playing Fields parkrun",
@@ -11708,9 +11708,9 @@
   "trace_m": null
  },
  "horspath": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.737281,
   "lon": -1.188165,
   "long": "Horspath parkrun",
@@ -14172,9 +14172,9 @@
   "trace_m": null
  },
  "leavesdencountry": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.704924,
   "lon": -0.403599,
   "long": "Leavesden Country parkrun",
@@ -15149,9 +15149,9 @@
   "trace_m": null
  },
  "lydney": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.721613,
   "lon": -2.52648,
   "long": "Lydney parkrun",
@@ -16112,9 +16112,9 @@
   "trace_m": null
  },
  "melkbosstrand": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.72855,
   "lon": 18.438259,
   "long": "Melkbosstrand parkrun",
@@ -16281,9 +16281,9 @@
   "trace_m": null
  },
  "merthyr": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.73896,
   "lon": -3.375658,
   "long": "Merthyr parkrun",
@@ -16413,9 +16413,9 @@
   "trace_m": null
  },
  "milfordwaterfront": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.710763,
   "lon": -5.031507,
   "long": "Milford Waterfront parkrun",
@@ -18320,9 +18320,9 @@
   "trace_m": null
  },
  "oakhill": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 5495,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.637718,
   "lon": -0.153744,
   "long": "Oak Hill parkrun",
@@ -19087,9 +19087,9 @@
   "trace_m": null
  },
  "paarl": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.740995,
   "lon": 18.969684,
   "long": "Paarl parkrun",
@@ -19279,9 +19279,9 @@
   "trace_m": null
  },
  "parccoedgwilym": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.697844,
   "lon": -3.880411,
   "long": "Parc Coed Gwilym parkrun",
@@ -19687,9 +19687,9 @@
   "trace_m": null
  },
  "penallta": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.644889,
   "lon": -3.245679,
   "long": "Penallta parkrun",
@@ -20337,9 +20337,9 @@
   "trace_m": null
  },
  "pontypool": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.699213,
   "lon": -3.028573,
   "long": "Pontypool parkrun",
@@ -20904,9 +20904,9 @@
   "trace_m": null
  },
  "pymmes": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 5371,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.61887,
   "lon": -0.066953,
   "long": "Pymmes parkrun",
@@ -21759,9 +21759,9 @@
   "trace_m": null
  },
  "robertson": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.807168,
   "lon": 19.873763,
   "long": "Robertson parkrun",
@@ -21831,9 +21831,9 @@
   "trace_m": null
  },
  "rodingvalley": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.638607,
   "lon": 0.066415,
   "long": "Roding Valley parkrun",
@@ -22574,9 +22574,9 @@
   "trace_m": null
  },
  "sandywater": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.680293,
   "lon": -4.174644,
   "long": "Sandy Water parkrun",
@@ -22909,9 +22909,9 @@
   "trace_m": null
  },
  "severnbridge": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.619014,
   "lon": -2.664531,
   "long": "Severn Bridge parkrun",
@@ -23807,9 +23807,9 @@
   "trace_m": null
  },
  "southwoodhamferrers": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.631642,
   "lon": 0.613014,
   "long": "South Woodham Ferrers parkrun",
@@ -24045,13 +24045,13 @@
   "trace_m": null
  },
  "stalbans": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 5361,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.75193,
   "lon": -0.355371,
   "long": "St Albans parkrun",
-  "source": "osm_9am_trace_doubled_offdist",
+  "source": "osm_9am_trace_x3_offdist",
   "status": "failed",
   "trace_date": "2017-07-15",
   "trace_m": 1787
@@ -24357,9 +24357,9 @@
   "trace_m": null
  },
  "stonehouse": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.752554,
   "lon": -2.287804,
   "long": "Stonehouse parkrun",
@@ -24441,9 +24441,9 @@
   "trace_m": null
  },
  "stratfordparkstroud": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 5738,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.74897,
   "lon": -2.225007,
   "long": "Stratford Park parkrun, Stroud",
@@ -26456,9 +26456,9 @@
   "trace_m": null
  },
  "universityparks": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.761468,
   "lon": -1.251068,
   "long": "University Parks parkrun",
@@ -26626,9 +26626,9 @@
   "trace_m": null
  },
  "valducharron": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.62479,
   "lon": 19.048987,
   "long": "Val du Charron parkrun",
@@ -28194,9 +28194,9 @@
   "trace_m": null
  },
  "wickfordmemorial": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.619452,
   "lon": 0.535186,
   "long": "Wickford Memorial parkrun",
@@ -28793,9 +28793,9 @@
   "trace_m": 478
  },
  "wotton": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.633149,
   "lon": -2.368786,
   "long": "Wotton parkrun",
@@ -28829,9 +28829,9 @@
   "trace_m": 2099
  },
  "wycomberye": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-16",
+  "last_tried": "2026-11-29",
   "lat": 51.62337,
   "lon": -0.74009,
   "long": "Wycombe Rye parkrun",
