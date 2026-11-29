@@ -1083,9 +1083,9 @@
   "trace_m": null
  },
  "bahnstadtpromenade": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.401453,
   "lon": 8.664843,
   "long": "Bahnstadt Promenade parkrun",
@@ -1870,9 +1870,9 @@
   "trace_m": null
  },
  "bellville": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.890643,
   "lon": 18.629274,
   "long": "Bellville parkrun",
@@ -1954,9 +1954,9 @@
   "trace_m": null
  },
  "benguelacove": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.346162,
   "lon": 19.132696,
   "long": "Benguela Cove parkrun",
@@ -2086,9 +2086,9 @@
   "trace_m": null
  },
  "bettysbay": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.351851,
   "lon": 18.926615,
   "long": "Betty\u2019s Bay parkrun",
@@ -2604,9 +2604,9 @@
   "trace_m": null
  },
  "bongamereserve": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.18203,
   "lon": 21.752808,
   "long": "Bon Game Reserve parkrun",
@@ -3035,9 +3035,9 @@
   "trace_m": null
  },
  "bridgetown": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.960435,
   "lon": 18.526226,
   "long": "Bridgetown parkrun",
@@ -3799,9 +3799,9 @@
   "trace_m": null
  },
  "caledongolfcourse": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.235934,
   "lon": 19.433708,
   "long": "Caledon Golf Course parkrun",
@@ -4459,9 +4459,9 @@
   "trace_m": null
  },
  "centurycity": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.897206,
   "lon": 18.506641,
   "long": "Century City parkrun",
@@ -5626,9 +5626,9 @@
   "trace_m": null
  },
  "constantiagreenbelt": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.008575,
   "lon": 18.440688,
   "long": "Constantia Greenbelt parkrun",
@@ -5793,9 +5793,9 @@
   "trace_m": null
  },
  "corkharbourgreenwaycarrigaline": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 51.811322,
   "lon": -8.370587,
   "long": "Cork Harbour Greenway parkrun, Carrigaline",
@@ -6163,9 +6163,9 @@
   "trace_m": null
  },
  "curromosselbayschool": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.192672,
   "lon": 22.110286,
   "long": "Curro Mossel Bay School parkrun",
@@ -7187,9 +7187,9 @@
   "trace_m": null
  },
  "dungarvangreenway": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 52.100642,
   "lon": -7.563808,
   "long": "Dungarvan Greenway parkrun",
@@ -7513,9 +7513,9 @@
   "trace_m": null
  },
  "ebenberg": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.183932,
   "lon": 8.120962,
   "long": "Ebenberg parkrun",
@@ -7873,9 +7873,9 @@
   "trace_m": null
  },
  "elsenzufer": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.139229,
   "lon": 8.918972,
   "long": "Elsenzufer parkrun",
@@ -8476,9 +8476,9 @@
   "trace_m": null
  },
  "fishhoek": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.120577,
   "lon": 18.398581,
   "long": "Fish Hoek parkrun",
@@ -9267,13 +9267,13 @@
   "trace_m": null
  },
  "george": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 4502,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.945385,
   "lon": 22.464767,
   "long": "George parkrun",
-  "source": "osm_9am_trace_doubled_offdist",
+  "source": "osm_9am_trace_x3_offdist",
   "status": "failed",
   "trace_date": "2010-01-02",
   "trace_m": 1501
@@ -10022,9 +10022,9 @@
   "trace_m": null
  },
  "greenpoint": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.904729,
   "lon": 18.40573,
   "long": "Green Point parkrun",
@@ -10616,9 +10616,9 @@
   "trace_m": null
  },
  "harkerville": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.038421,
   "lon": 23.24131,
   "long": "Harkerville parkrun",
@@ -10724,9 +10724,9 @@
   "trace_m": null
  },
  "hartenboschvillage": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.112649,
   "lon": 22.106174,
   "long": "Hart & Bosch Village parkrun",
@@ -11505,9 +11505,9 @@
   "trace_m": null
  },
  "hofgarten": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.197989,
   "lon": 9.506624,
   "long": "Hofgarten parkrun",
@@ -11660,9 +11660,9 @@
   "trace_m": null
  },
  "hopkinsland": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.392084,
   "lon": 20.838376,
   "long": "Hopkins Land parkrun",
@@ -11756,9 +11756,9 @@
   "trace_m": null
  },
  "houtbay": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.034137,
   "lon": 18.351688,
   "long": "Hout Bay parkrun",
@@ -13357,9 +13357,9 @@
   "trace_m": null
  },
  "knysna": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.045911,
   "lon": 23.06934,
   "long": "Knysna parkrun",
@@ -13585,9 +13585,9 @@
   "trace_m": null
  },
  "kurtschumacherpromenade": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.778058,
   "lon": 9.931715,
   "long": "Kurt-Schumacher-Promenade parkrun",
@@ -13885,9 +13885,9 @@
   "trace_m": null
  },
  "landesgartenschaupark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.289125,
   "lon": 11.455953,
   "long": "Landesgartenschau Park parkrun",
@@ -14256,9 +14256,9 @@
   "trace_m": null
  },
  "leinpfad": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.442756,
   "lon": 6.634672,
   "long": "Leinpfad parkrun",
@@ -15943,9 +15943,9 @@
   "trace_m": null
  },
  "mattheiserweiher": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.734621,
   "lon": 6.641721,
   "long": "Mattheiser Weiher parkrun",
@@ -16209,9 +16209,9 @@
   "trace_m": null
  },
  "mentorscountryestate": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.017025,
   "lon": 24.892898,
   "long": "Mentors Country Estate parkrun",
@@ -16570,9 +16570,9 @@
   "trace_m": null
  },
  "mitchellsplain": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.043918,
   "lon": 18.597581,
   "long": "Mitchells Plain parkrun",
@@ -17563,13 +17563,13 @@
   "trace_m": null
  },
  "neckarau": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 5439,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.448503,
   "lon": 8.453797,
   "long": "Neckarau parkrun",
-  "source": "osm_9am_trace_doubled_offdist",
+  "source": "osm_9am_trace_x2_offdist",
   "status": "failed",
   "trace_date": "2019-02-16",
   "trace_m": 2720
@@ -17982,9 +17982,9 @@
   "trace_m": null
  },
  "normhudlintrails": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.969224,
   "lon": 25.45499,
   "long": "Norm-Hudlin Trails parkrun",
@@ -18560,9 +18560,9 @@
   "trace_m": null
  },
  "okurakaigankoen": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 34.642379,
   "lon": 135.008025,
   "long": "Okura kaigan koen parkrun",
@@ -19663,9 +19663,9 @@
   "trace_date": "2017-02-25"
  },
  "pehobiebeach": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.980149,
   "lon": 25.657368,
   "long": "PE Hobie Beach parkrun",
@@ -20698,9 +20698,9 @@
   "trace_m": null
  },
  "prestelsee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.174065,
   "lon": 8.49073,
   "long": "Prestelsee parkrun",
@@ -21891,9 +21891,9 @@
   "trace_m": null
  },
  "rondeboschcommon": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.959376,
   "lon": 18.480871,
   "long": "Rondebosch Common parkrun",
@@ -22622,9 +22622,9 @@
   "trace_m": null
  },
  "sardiniabay": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.012166,
   "lon": 25.495691,
   "long": "Sardinia Bay parkrun",
@@ -22670,9 +22670,9 @@
   "trace_m": null
  },
  "schoenbusch": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.954444,
   "lon": 9.10789,
   "long": "Sch\u00f6nbusch parkrun",
@@ -22801,9 +22801,9 @@
   "trace_m": null
  },
  "seewoog": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.459034,
   "lon": 7.565463,
   "long": "Seewoog parkrun",
@@ -23831,9 +23831,9 @@
   "trace_m": null
  },
  "speyerleinpfad": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.31512,
   "lon": 8.452175,
   "long": "Speyer Leinpfad parkrun",
@@ -23997,9 +23997,9 @@
   "trace_m": null
  },
  "stadtpark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.47441,
   "lon": 10.99843,
   "long": "Stadtpark parkrun",
@@ -24213,9 +24213,9 @@
   "trace_m": null
  },
  "stfrancis": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.162285,
   "lon": 24.815401,
   "long": "St Francis parkrun",
@@ -24237,9 +24237,9 @@
   "trace_m": null
  },
  "stgeorges": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.966819,
   "lon": 25.604333,
   "long": "St George\u2019s parkrun",
@@ -24261,9 +24261,9 @@
   "trace_m": null
  },
  "stilbaaiwestbeach": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.383798,
   "lon": 21.422696,
   "long": "Stilbaai West Beach parkrun",
@@ -24405,9 +24405,9 @@
   "trace_m": null
  },
  "stormsriver": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.965961,
   "lon": 23.886769,
   "long": "Storms River parkrun",
@@ -24802,9 +24802,9 @@
   "trace_m": null
  },
  "swellendam": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.00627,
   "lon": 20.439211,
   "long": "Swellendam parkrun",
@@ -27644,9 +27644,9 @@
   "trace_m": null
  },
  "wellsestate": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.83701,
   "lon": 25.650378,
   "long": "Wells Estate parkrun",
@@ -27656,9 +27656,9 @@
   "trace_m": null
  },
  "weltevredewineestate": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -33.942779,
   "lon": 20.051393,
   "long": "Weltevrede Wine Estate parkrun",
@@ -28529,9 +28529,9 @@
   "trace_m": null
  },
  "woehrdersee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.453442,
   "lon": 11.099892,
   "long": "W\u00f6hrder See parkrun",
@@ -29251,9 +29251,9 @@
   "trace_m": null
  },
  "zandvlei": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": -34.098764,
   "lon": 18.469422,
   "long": "Zandvlei parkrun",
