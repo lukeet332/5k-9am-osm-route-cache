@@ -2772,9 +2772,9 @@
   "trace_m": null
  },
  "brabrand": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 56.165699,
   "lon": 10.141282,
   "long": "Brabrand parkrun",
@@ -3727,9 +3727,9 @@
   "trace_m": null
  },
  "bygholm": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 55.864821,
   "lon": 9.826912,
   "long": "Bygholm parkrun",
@@ -5555,9 +5555,9 @@
   "trace_m": null
  },
  "comopark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 44.983345,
   "lon": -93.143248,
   "long": "Como Park parkrun",
@@ -6635,9 +6635,9 @@
   "trace_m": null
  },
  "desmoinescreek": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 47.40419,
   "lon": -122.329949,
   "long": "Des Moines Creek parkrun",
@@ -6743,9 +6743,9 @@
   "trace_m": null
  },
  "dietenbach": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 47.999723,
   "lon": 7.805913,
   "long": "Dietenbach parkrun",
@@ -6983,9 +6983,9 @@
   "trace_m": null
  },
  "dreilaendergarten": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 47.586611,
   "lon": 7.610583,
   "long": "Dreil\u00e4ndergarten parkrun",
@@ -7332,9 +7332,9 @@
   "trace_m": null
  },
  "eagan": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 44.797663,
   "lon": -93.175378,
   "long": "Eagan parkrun",
@@ -8163,9 +8163,9 @@
   "trace_m": null
  },
  "faelledparken": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 5317,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 55.701775,
   "lon": 12.568917,
   "long": "F\u00e6lledparken parkrun",
@@ -8765,9 +8765,9 @@
   "trace_m": null
  },
  "fortward": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 47.580654,
   "lon": -122.525322,
   "long": "Fort Ward parkrun",
@@ -8885,9 +8885,9 @@
   "trace_m": null
  },
  "friedrichsau": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.411138,
   "lon": 10.012702,
   "long": "Friedrichsau parkrun",
@@ -8945,9 +8945,9 @@
   "trace_m": null
  },
  "fuglsangso": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 56.156235,
   "lon": 8.954318,
   "long": "Fuglsang S\u00f8 parkrun",
@@ -9471,9 +9471,9 @@
   "trace_m": null
  },
  "globe": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.110802,
   "lon": 9.735015,
   "long": "Globe parkrun",
@@ -10496,9 +10496,9 @@
   "trace_m": null
  },
  "hamletpark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 44.821408,
   "lon": -92.957775,
   "long": "Hamlet Park parkrun",
@@ -11469,9 +11469,9 @@
   "trace_m": null
  },
  "hockgraben": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 47.682837,
   "lon": 9.184252,
   "long": "Hockgraben parkrun",
@@ -11541,9 +11541,9 @@
   "trace_m": null
  },
  "holbaekfaelled": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 55.708668,
   "lon": 11.740032,
   "long": "Holb\u00e6k F\u00e6lled parkrun",
@@ -11939,9 +11939,9 @@
   "trace_m": null
  },
  "illeruferkempten": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 47.741133,
   "lon": 10.308598,
   "long": "Illerufer parkrun, Kempten",
@@ -12717,9 +12717,9 @@
   "trace_m": null
  },
  "kastanienallee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.515457,
   "lon": 9.046693,
   "long": "Kastanienallee parkrun",
@@ -13465,9 +13465,9 @@
   "trace_m": null
  },
  "kraeherwald": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.783517,
   "lon": 9.143246,
   "long": "Kr\u00e4herwald parkrun",
@@ -13645,9 +13645,9 @@
   "trace_m": null
  },
  "lahdensatama": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 60.991561,
   "lon": 25.645077,
   "long": "Lahden satama parkrun",
@@ -15076,9 +15076,9 @@
   "trace_m": null
  },
  "luitpold": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.755364,
   "lon": 11.427231,
   "long": "Luitpold parkrun",
@@ -15185,9 +15185,9 @@
   "trace_m": null
  },
  "lyngby": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 55.77637,
   "lon": 12.49826,
   "long": "Lyngby parkrun",
@@ -15895,9 +15895,9 @@
   "trace_m": null
  },
  "marysyoung": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 45.379698,
   "lon": -122.627926,
   "long": "Mary S. Young parkrun",
@@ -15955,9 +15955,9 @@
   "trace_m": null
  },
  "mattilanniemi": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 62.229396,
   "lon": 25.732898,
   "long": "Mattilanniemi parkrun",
@@ -16738,9 +16738,9 @@
   "trace_m": null
  },
  "monrepos": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.918396,
   "lon": 9.172071,
   "long": "Monrepos parkrun",
@@ -17575,9 +17575,9 @@
   "trace_m": 2720
  },
  "neckaruferesslingen": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.728248,
   "lon": 9.324445,
   "long": "Neckarufer parkrun, Esslingen",
@@ -17814,9 +17814,9 @@
   "trace_m": null
  },
  "nibe": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 56.987144,
   "lon": 9.654837,
   "long": "Nibe parkrun",
@@ -17946,9 +17946,9 @@
   "trace_m": null
  },
  "nordrefaelled": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 56.48583,
   "lon": 10.031231,
   "long": "Nordre F\u00e6lled parkrun, Randers",
@@ -18404,9 +18404,9 @@
   "trace_m": null
  },
  "oberwald": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.984061,
   "lon": 8.407876,
   "long": "Oberwald parkrun",
@@ -19819,9 +19819,9 @@
   "trace_m": null
  },
  "perrigo": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 47.684137,
   "lon": -122.080892,
   "long": "Perrigo parkrun",
@@ -20204,9 +20204,9 @@
   "trace_m": null
  },
  "pokkinen": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 65.015719,
   "lon": 25.4689,
   "long": "Pokkinen parkrun",
@@ -20433,9 +20433,9 @@
   "trace_m": null
  },
  "porinmetsa": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 61.47482,
   "lon": 21.773003,
   "long": "Porin mets\u00e4 parkrun",
@@ -20868,9 +20868,9 @@
   "trace_m": null
  },
  "puolarmaari": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 60.177056,
   "lon": 24.697029,
   "long": "Puolarmaari parkrun",
@@ -21238,9 +21238,9 @@
   "trace_m": null
  },
  "redmondcentralconnectortrail": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 47.673754,
   "lon": -122.127259,
   "long": "Redmond Central Connector Trail parkrun",
@@ -21336,9 +21336,9 @@
   "trace_m": null
  },
  "renton": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 47.480273,
   "lon": -122.1992,
   "long": "Renton parkrun",
@@ -21495,9 +21495,9 @@
   "trace_m": null
  },
  "riemer": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.12678,
   "lon": 11.692037,
   "long": "Riemer parkrun",
@@ -21783,9 +21783,9 @@
   "trace_m": null
  },
  "rockcreektrail": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 45.557118,
   "lon": -122.862376,
   "long": "Rock Creek Trail parkrun",
@@ -21988,9 +21988,9 @@
   "trace_m": null
  },
  "rosensteinpark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.805193,
   "lon": 9.192439,
   "long": "Rosensteinpark parkrun",
@@ -22465,9 +22465,9 @@
   "trace_m": null
  },
  "salmoncreektrail": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 45.708036,
   "lon": -122.663147,
   "long": "Salmon Creek Trail parkrun",
@@ -23891,9 +23891,9 @@
   "trace_m": null
  },
  "sportparkrems": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.814706,
   "lon": 9.540467,
   "long": "Sportpark Rems parkrun",
@@ -24874,9 +24874,9 @@
   "trace_m": null
  },
  "talaue": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.831451,
   "lon": 9.320452,
   "long": "Talaue parkrun",
@@ -24982,9 +24982,9 @@
   "trace_m": null
  },
  "tampere": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 5494,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 61.492554,
   "lon": 23.759243,
   "long": "Tampere parkrun",
@@ -25749,9 +25749,9 @@
   "trace_m": null
  },
  "tokoinranta": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 60.180235,
   "lon": 24.946594,
   "long": "Tokoinranta parkrun",
@@ -25785,9 +25785,9 @@
   "trace_m": null
  },
  "tollgatefarmparkbaqwab": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 47.50298,
   "lon": -121.799587,
   "long": "Tollgate Farm Park parkrun, baq\u02b7ab",
@@ -26554,9 +26554,9 @@
   "trace_m": null
  },
  "urheilupuisto": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 60.442292,
   "lon": 22.259078,
   "long": "Urheilupuisto parkrun",
@@ -26614,9 +26614,9 @@
   "trace_m": null
  },
  "vaaksynkanava": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 61.177524,
   "lon": 25.538652,
   "long": "V\u00e4\u00e4ksyn kanava parkrun",
@@ -27740,9 +27740,9 @@
   "trace_m": null
  },
  "wertwiesen": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 49.131341,
   "lon": 9.201216,
   "long": "Wertwiesen parkrun",
@@ -27884,9 +27884,9 @@
   "trace_m": null
  },
  "westpark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.122967,
   "lon": 11.531027,
   "long": "Westpark parkrun",
@@ -28421,9 +28421,9 @@
   "trace_m": null
  },
  "winthroptrailhead": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-14",
+  "last_tried": "2026-11-29",
   "lat": 48.468375,
   "lon": -120.182261,
   "long": "Winthrop Trailhead parkrun",
@@ -28493,9 +28493,9 @@
   "trace_m": null
  },
  "wittelsbacher": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-15",
+  "last_tried": "2026-11-29",
   "lat": 48.359944,
   "lon": 10.886209,
   "long": "Wittelsbacher parkrun",
