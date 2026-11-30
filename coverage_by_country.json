@@ -1,23 +1,23 @@
 {
- "world_total": 2430,
+ "world_total": 2432,
  "world_mapped": 168,
  "countries": [
   {
    "code": 97,
    "name": "United Kingdom",
-   "total": 904,
+   "total": 905,
    "mapped": 143
   },
   {
    "code": 3,
    "name": "Australia",
-   "total": 549,
+   "total": 551,
    "mapped": 2
   },
   {
    "code": 85,
    "name": "South Africa",
-   "total": 235,
+   "total": 233,
    "mapped": 6
   },
   {
@@ -29,7 +29,7 @@
   {
    "code": 74,
    "name": "Poland",
-   "total": 109,
+   "total": 110,
    "mapped": 7
   },
   {
