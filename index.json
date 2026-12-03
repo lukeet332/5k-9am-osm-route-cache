@@ -362,9 +362,9 @@
   "trace_m": null
  },
  "allerpark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.435226,
   "lon": 10.817604,
   "long": "Allerpark parkrun",
@@ -399,9 +399,9 @@
   "trace_m": 1710
  },
  "alstervorland": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 53.573708,
   "lon": 10.002464,
   "long": "Alstervorland parkrun",
@@ -1978,9 +1978,9 @@
   "trace_m": null
  },
  "bereisland": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.632369,
   "lon": -9.81755,
   "long": "Bere Island parkrun",
@@ -3442,7 +3442,7 @@
  "bughunterwaters": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.28625,
   "lon": 0.065252,
   "long": "Bug Hunter Waters parkrun",
@@ -4054,9 +4054,9 @@
   "trace_m": null
  },
  "caputhersee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.342665,
   "lon": 12.999986,
   "long": "Caputher See parkrun",
@@ -4246,13 +4246,13 @@
   "trace_m": null
  },
  "castlehaven": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 5804,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.551575,
   "lon": -9.170294,
   "long": "Castlehaven parkrun",
-  "source": "osm_9am_trace_doubled_offdist",
+  "source": "osm_9am_trace_x2_offdist",
   "status": "failed",
   "trace_date": "2020-02-08",
   "trace_m": 2902
@@ -5216,9 +5216,9 @@
   "trace_m": null
  },
  "clonakilty": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.617636,
   "lon": -8.89884,
   "long": "Clonakilty parkrun",
@@ -6441,7 +6441,7 @@
  "daventry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.262374,
   "lon": -1.15732,
   "long": "Daventry parkrun",
@@ -7921,9 +7921,9 @@
   "trace_m": null
  },
  "emmerwiesen": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.979457,
   "lon": 9.25315,
   "long": "Emmerwiesen parkrun",
@@ -8827,7 +8827,7 @@
  "franksfarm": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.252306,
   "lon": -0.079185,
   "long": "Frank\u2019s Farm parkrun",
@@ -9291,9 +9291,9 @@
   "trace_m": null
  },
  "georgengarten": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.3905,
   "lon": 9.702945,
   "long": "Georgengarten parkrun",
@@ -9435,9 +9435,9 @@
   "trace_m": null
  },
  "glengarriff": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.755548,
   "lon": -9.566904,
   "long": "Glengarriff parkrun",
@@ -10131,7 +10131,7 @@
  "groe": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.150418,
   "lon": -3.403113,
   "long": "Groe parkrun",
@@ -10164,9 +10164,9 @@
   "trace_m": null
  },
  "grosserspektesee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.546411,
   "lon": 13.164824,
   "long": "Gro\u00dfer Spektesee parkrun",
@@ -10857,9 +10857,9 @@
   "trace_date": "2025-04-12"
  },
  "havelkanal": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": 4760,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.613948,
   "lon": 13.191797,
   "long": "Havelkanal parkrun",
@@ -12086,7 +12086,7 @@
  "irchestercountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.285076,
   "lon": -0.673649,
   "long": "Irchester Country parkrun",
@@ -12850,9 +12850,9 @@
   "trace_m": null
  },
  "kemnadersee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.438069,
   "lon": 7.281266,
   "long": "Kemnader See parkrun",
@@ -13006,9 +13006,9 @@
   "trace_m": null
  },
  "kiessee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.519354,
   "lon": 9.923981,
   "long": "Kiessee parkrun",
@@ -13370,9 +13370,9 @@
   "trace_m": null
  },
  "koenigshof": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 53.275351,
   "lon": 9.491959,
   "long": "K\u00f6nigshof parkrun",
@@ -13526,9 +13526,9 @@
   "trace_m": null
  },
  "krupundersee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 53.625176,
   "lon": 9.87603,
   "long": "Krupunder See parkrun",
@@ -13538,9 +13538,9 @@
   "trace_m": null
  },
  "kuechenholz": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.315327,
   "lon": 12.337807,
   "long": "K\u00fcchenholz parkrun",
@@ -13562,9 +13562,9 @@
   "trace_m": null
  },
  "kulturparkneubrandenburg": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 53.552073,
   "lon": 13.255029,
   "long": "Kulturpark Neubrandenburg parkrun",
@@ -14175,7 +14175,7 @@
  "leamington": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.28714,
   "lon": -1.504655,
   "long": "Leamington parkrun",
@@ -14656,7 +14656,7 @@
  "llanerchaeron": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.220443,
   "lon": -4.235798,
   "long": "Llanerchaeron parkrun",
@@ -15980,9 +15980,9 @@
   "trace_m": null
  },
  "mauerweg": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.407965,
   "lon": 13.341577,
   "long": "Mauerweg parkrun",
@@ -16619,9 +16619,9 @@
   "trace_m": null
  },
  "miyagawaloveriverkoen": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 34.502486,
   "lon": 136.687226,
   "long": "Miyagawa Love River koen parkrun",
@@ -16739,9 +16739,9 @@
   "trace_m": null
  },
  "mondscheinwiese": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.417712,
   "lon": 7.016968,
   "long": "Mondscheinwiese parkrun",
@@ -16823,9 +16823,9 @@
   "trace_m": null
  },
  "moorbek": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 53.70882,
   "lon": 9.993277,
   "long": "Moorbek parkrun",
@@ -18035,7 +18035,7 @@
  "northampton": {
   "built_by": "v0.10.0",
   "distance_m": 4021,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.248143,
   "lon": -0.884445,
   "long": "Northampton parkrun",
@@ -18406,9 +18406,9 @@
   "trace_m": null
  },
  "obersee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.058616,
   "lon": 8.558893,
   "long": "Obersee parkrun",
@@ -19125,9 +19125,9 @@
   "trace_m": null
  },
  "padersee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.734172,
   "lon": 8.726548,
   "long": "Padersee parkrun",
@@ -19917,9 +19917,9 @@
   "trace_m": null
  },
  "pferdebachtal": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.476712,
   "lon": 7.470435,
   "long": "Pferdebachtal parkrun",
@@ -20809,9 +20809,9 @@
   "trace_m": 5068
  },
  "prinzenpark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.264598,
   "lon": 10.552539,
   "long": "Prinzenpark parkrun",
@@ -21061,7 +21061,7 @@
  "queensway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.30484,
   "lon": -0.724143,
   "long": "Queensway parkrun",
@@ -21073,7 +21073,7 @@
  "queenswoodcountrypark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.158443,
   "lon": -2.723025,
   "long": "Queenswood Country Park parkrun",
@@ -22192,9 +22192,9 @@
   "trace_date": "2017-03-04"
  },
  "rubbenbruchsee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.289292,
   "lon": 7.989072,
   "long": "Rubbenbruchsee parkrun",
@@ -22421,7 +22421,7 @@
  "salceyforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.159223,
   "lon": -0.841556,
   "long": "Salcey Forest parkrun",
@@ -23379,7 +23379,7 @@
  "sixfieldsupton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.228528,
   "lon": -0.942236,
   "long": "Sixfields Upton parkrun",
@@ -24468,7 +24468,7 @@
  "stratforduponavon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.184998,
   "lon": -1.701445,
   "long": "Stratford-upon-Avon parkrun",
@@ -25186,9 +25186,9 @@
   "trace_m": 4180
  },
  "tempelhoferfeld": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 52.474315,
   "lon": 13.39117,
   "long": "Tempelhofer Feld parkrun",
@@ -26001,9 +26001,9 @@
   "trace_m": null
  },
  "tramorevalley": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.877221,
   "lon": -8.456427,
   "long": "Tramore Valley parkrun, Cork",
@@ -26313,9 +26313,9 @@
   "trace_m": null
  },
  "uerdingerstadtpark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.362075,
   "lon": 6.637494,
   "long": "Uerdinger Stadtpark parkrun",
@@ -26398,9 +26398,9 @@
   "trace_m": null
  },
  "unisee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 53.108575,
   "lon": 8.834818,
   "long": "Unisee parkrun",
@@ -27445,7 +27445,7 @@
  "warwickracecourse": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.280789,
   "lon": -1.595954,
   "long": "Warwick Racecourse parkrun",
@@ -27718,9 +27718,9 @@
   "trace_m": null
  },
  "werdersee": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 53.062018,
   "lon": 8.811122,
   "long": "Werdersee parkrun",
@@ -27924,7 +27924,7 @@
  "weststowcountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.311579,
   "lon": 0.640728,
   "long": "West Stow Country parkrun",
@@ -28232,9 +28232,9 @@
   "trace_m": null
  },
  "wienburgpark": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.981959,
   "lon": 7.622357,
   "long": "Wienburgpark parkrun",
@@ -28725,7 +28725,7 @@
  "worcesterpitchcroft": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-18",
+  "last_tried": "2026-12-03",
   "lat": 52.201513,
   "lon": -2.231964,
   "long": "Worcester Pitchcroft parkrun",
@@ -29325,9 +29325,9 @@
   "status": "failed"
  },
  "ziegelwiese": {
-  "built_by": "v0.9.0",
+  "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-17",
+  "last_tried": "2026-12-03",
   "lat": 51.49366,
   "lon": 11.954659,
   "long": "Ziegelwiese parkrun",
