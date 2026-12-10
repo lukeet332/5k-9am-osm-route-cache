@@ -533,7 +533,7 @@
  "ancholmevalleyway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.553676,
   "lon": -0.496441,
   "long": "Ancholme Valley Way parkrun",
@@ -1361,7 +1361,7 @@
  "barnsley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.544369,
   "lon": -1.486115,
   "long": "Barnsley parkrun",
@@ -1397,7 +1397,7 @@
  "barrycurtis": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -36.9597,
   "lon": 174.914382,
   "long": "Barry Curtis parkrun",
@@ -1505,7 +1505,7 @@
  "battersea": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.478869,
   "lon": -0.160095,
   "long": "Battersea parkrun",
@@ -2582,7 +2582,7 @@
  "bolton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.574715,
   "lon": -2.395615,
   "long": "Bolton parkrun",
@@ -3550,7 +3550,7 @@
  "burgess": {
   "built_by": "v0.10.0",
   "distance_m": 6206,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.484536,
   "lon": -0.081024,
   "long": "Burgess parkrun",
@@ -4485,7 +4485,7 @@
  "chaddertonhall": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.554066,
   "lon": -2.158552,
   "long": "Chadderton Hall parkrun",
@@ -4774,7 +4774,7 @@
  "chippenham": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.460469,
   "lon": -2.113119,
   "long": "Chippenham parkrun",
@@ -5027,7 +5027,7 @@
  "claphamcommon": {
   "built_by": "v0.10.0",
   "distance_m": 5950,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.455873,
   "lon": -0.151331,
   "long": "Clapham Common parkrun",
@@ -5122,7 +5122,7 @@
  "cleethorpes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.541552,
   "lon": -0.025384,
   "long": "Cleethorpes parkrun",
@@ -5843,7 +5843,7 @@
  "cornwallpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -36.895495,
   "lon": 174.789414,
   "long": "Cornwall Park parkrun",
@@ -6177,7 +6177,7 @@
  "cusworthhall": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.529479,
   "lon": -1.177617,
   "long": "Cusworth Hall parkrun",
@@ -7502,7 +7502,7 @@
  "eastville": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.475453,
   "lon": -2.554304,
   "long": "Eastville parkrun",
@@ -8994,7 +8994,7 @@
  "fulhampalace": {
   "built_by": "v0.10.0",
   "distance_m": 5399,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.472465,
   "lon": -0.218493,
   "long": "Fulham Palace parkrun",
@@ -10389,7 +10389,7 @@
  "haighwoodland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.572714,
   "lon": -2.609519,
   "long": "Haigh Woodland parkrun",
@@ -10989,7 +10989,7 @@
  "heaton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.531975,
   "lon": -2.256263,
   "long": "Heaton parkrun",
@@ -11349,7 +11349,7 @@
  "hillyfields": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.460143,
   "lon": -0.025019,
   "long": "Hilly Fields parkrun",
@@ -11409,7 +11409,7 @@
  "historickopubridge": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -37.190061,
   "lon": 175.56561,
   "long": "Historic K\u014dp\u016b Bridge parkrun",
@@ -11459,7 +11459,7 @@
  "hobsonvillepoint": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -36.790147,
   "lon": 174.672716,
   "long": "Hobsonville Point parkrun",
@@ -12958,7 +12958,7 @@
  "kewwakehurst": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.066755,
   "lon": -0.088633,
   "long": "Kew Wakehurst parkrun",
@@ -14480,6 +14480,18 @@
   "status": "success",
   "trace_date": "2017-01-14",
   "trace_m": 4949
+ },
+ "lincolnwetlands": {
+  "built_by": "v0.10.0",
+  "distance_m": null,
+  "last_tried": "2026-12-10",
+  "lat": -43.650893,
+  "lon": 172.496974,
+  "long": "Lincoln Wetlands parkrun",
+  "relation_m": null,
+  "source": null,
+  "status": "gap",
+  "trace_m": null
  },
  "linfordwood": {
   "distance_m": 5127,
@@ -16656,7 +16668,7 @@
  "moanapointreserve": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -37.197017,
   "lon": 175.862373,
   "long": "Moana Point Reserve parkrun",
@@ -16919,7 +16931,7 @@
  "morrinsvillerecreationground": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -37.663175,
   "lon": 175.526212,
   "long": "Morrinsville Recreation Ground parkrun",
@@ -18069,7 +18081,7 @@
  "northernpathway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -36.728682,
   "lon": 174.713764,
   "long": "Northern Pathway parkrun",
@@ -18598,7 +18610,7 @@
  "olddeerpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.464417,
   "lon": -0.306973,
   "long": "Old Deer Park parkrun",
@@ -18634,7 +18646,7 @@
  "oldham": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.534187,
   "lon": -2.104118,
   "long": "Oldham parkrun",
@@ -18754,7 +18766,7 @@
  "opahekepark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -37.085808,
   "lon": 174.953833,
   "long": "\u014cpaheke Park parkrun",
@@ -18790,7 +18802,7 @@
  "orakeibay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -36.863563,
   "lon": 174.812349,
   "long": "\u014cr\u0101kei Bay parkrun",
@@ -18956,7 +18968,7 @@
  "osterley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.489403,
   "lon": -0.349889,
   "long": "Osterley parkrun",
@@ -19064,7 +19076,7 @@
  "owairaka": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -36.896454,
   "lon": 174.722758,
   "long": "Owairaka parkrun",
@@ -19570,7 +19582,7 @@
  "parrspark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -36.904598,
   "lon": 174.630589,
   "long": "Parrs Park parkrun",
@@ -19630,7 +19642,7 @@
  "peckhamrye": {
   "built_by": "v0.10.0",
   "distance_m": 3878,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.455486,
   "lon": -0.060688,
   "long": "Peckham Rye parkrun",
@@ -19724,7 +19736,7 @@
  "penistone": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.526568,
   "lon": -1.635407,
   "long": "Penistone parkrun",
@@ -20289,7 +20301,7 @@
  "pomphreyhill": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.479321,
   "lon": -2.47805,
   "long": "Pomphrey Hill parkrun",
@@ -20543,7 +20555,7 @@
  "porthcawl": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.476331,
   "lon": -3.705976,
   "long": "Porthcawl parkrun",
@@ -21167,7 +21179,7 @@
  "reading": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.460384,
   "lon": -0.941573,
   "long": "Reading parkrun",
@@ -21422,7 +21434,7 @@
  "rhodes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-10",
   "lat": -33.847462,
   "lon": 151.081803,
   "long": "Rhodes parkrun",
@@ -22502,7 +22514,7 @@
  "sandallpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.544969,
   "lon": -1.089474,
   "long": "Sandall Park parkrun",
@@ -23461,7 +23473,7 @@
  "skipton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-10",
   "lat": 53.961331,
   "lon": -2.030004,
   "long": "Skipton parkrun",
@@ -23665,7 +23677,7 @@
  "southendreserve": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -37.02786,
   "lon": 175.871613,
   "long": "South End Reserve parkrun",
@@ -23689,7 +23701,7 @@
  "southernpath": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -37.04751,
   "lon": 174.913971,
   "long": "Southern Path parkrun",
@@ -25101,7 +25113,7 @@
  "tawdvalley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.550281,
   "lon": -2.775829,
   "long": "Tawd Valley parkrun",
@@ -25293,7 +25305,7 @@
  "thamespathwoolwich": {
   "built_by": "v0.10.0",
   "distance_m": 5667,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.49615,
   "lon": 0.076671,
   "long": "Thames Path parkrun, Woolwich",
@@ -25678,7 +25690,7 @@
  "thurrock": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.491427,
   "lon": 0.363436,
   "long": "Thurrock parkrun, Orsett Heath",
@@ -25964,7 +25976,7 @@
  "toyen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-10",
   "lat": 59.919427,
   "lon": 10.77791,
   "long": "T\u00f8yen parkrun",
@@ -26036,7 +26048,7 @@
  "trelaipark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.478969,
   "lon": -3.232766,
   "long": "Trelai Park parkrun",
@@ -26060,7 +26072,7 @@
  "tremorfa": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 51.486237,
   "lon": -3.132727,
   "long": "Tremorfa parkrun",
@@ -26168,7 +26180,7 @@
  "tuffcraterreserve": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -36.802002,
   "lon": 174.757418,
   "long": "Tuff Crater Reserve parkrun",
@@ -26794,7 +26806,7 @@
  "vermuydenway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-26",
+  "last_tried": "2026-12-10",
   "lat": 53.561636,
   "lon": -0.848034,
   "long": "Vermuyden Way parkrun",
@@ -27861,7 +27873,7 @@
  "westernsprings": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-25",
+  "last_tried": "2026-12-10",
   "lat": -36.865137,
   "lon": 174.720411,
   "long": "Western Springs parkrun",
