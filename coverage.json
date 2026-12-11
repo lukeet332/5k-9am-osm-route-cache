@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "label": "parkruns successfully mapped",
- "message": "168/2434 (6.9%)",
+ "message": "168/2437 (6.9%)",
  "color": "brightgreen",
  "locked": 168,
- "total": 2434,
+ "total": 2437,
  "percent": 6.9
 }
