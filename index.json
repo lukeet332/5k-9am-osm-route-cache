@@ -486,7 +486,7 @@
  "ambleside": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.326794,
   "lon": -123.155175,
   "long": "Ambleside parkrun",
@@ -1457,7 +1457,7 @@
  "basingstoke": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.258831,
   "lon": -1.082035,
   "long": "Basingstoke parkrun",
@@ -1661,7 +1661,7 @@
  "beban": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.198597,
   "lon": -123.995057,
   "long": "Beban parkrun",
@@ -1848,7 +1848,7 @@
  "bellevue": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 46.500362,
   "lon": -84.298049,
   "long": "Bellevue parkrun",
@@ -2438,7 +2438,7 @@
  "blaisecastle": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.505672,
   "lon": -2.632932,
   "long": "Blaise Castle parkrun",
@@ -2690,7 +2690,7 @@
  "boulevardlake": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 48.454808,
   "lon": -89.197557,
   "long": "Boulevard Lake parkrun",
@@ -4068,7 +4068,7 @@
  "cardiff": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.49736,
   "lon": -3.207107,
   "long": "Cardiff parkrun",
@@ -4413,7 +4413,7 @@
  "centralburnaby": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.229288,
   "lon": -123.012837,
   "long": "Central parkrun, Burnaby",
@@ -4918,7 +4918,7 @@
  "churchillparkway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.866258,
   "lon": -97.114076,
   "long": "Churchill Parkway parkrun",
@@ -5266,7 +5266,7 @@
  "cloverpoint": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 48.40457,
   "lon": -123.350007,
   "long": "Clover Point parkrun",
@@ -5819,7 +5819,7 @@
  "cornerbrookstreamtrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 48.944105,
   "lon": -57.937618,
   "long": "Corner Brook Stream Trail parkrun",
@@ -5903,7 +5903,7 @@
  "courtenayairpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.681959,
   "lon": -124.982817,
   "long": "Courtenay Airpark parkrun",
@@ -9280,7 +9280,7 @@
  "georgelanememorial": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 50.579381,
   "lon": -113.879142,
   "long": "George Lane Memorial parkrun",
@@ -9328,7 +9328,7 @@
  "gillieslake": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 48.480373,
   "lon": -81.321352,
   "long": "Gillies Lake parkrun",
@@ -10059,7 +10059,7 @@
  "greenwichpeninsula": {
   "built_by": "v0.10.0",
   "distance_m": 6271,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.501803,
   "lon": 0.007859,
   "long": "Greenwich Peninsula parkrun",
@@ -10233,7 +10233,7 @@
  "guildford": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.247383,
   "lon": -0.562062,
   "long": "Guildford parkrun",
@@ -10268,7 +10268,7 @@
  "gunnersbury": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.499405,
   "lon": -0.292253,
   "long": "Gunnersbury parkrun",
@@ -11049,7 +11049,7 @@
  "hendersonlake": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.687498,
   "lon": -112.80646,
   "long": "Henderson Lake parkrun",
@@ -11734,7 +11734,7 @@
  "horwoodsfarm": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": -26.145256,
   "lon": 28.165013,
   "long": "Horwoods Farm parkrun",
@@ -11977,7 +11977,7 @@
  "ingrebournehill": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.527042,
   "lon": 0.194266,
   "long": "Ingrebourne Hill parkrun",
@@ -12311,7 +12311,7 @@
  "jeskynscommunitywoodland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.402538,
   "lon": 0.387448,
   "long": "Jeskyns Community Woodland parkrun",
@@ -13454,7 +13454,7 @@
  "kovach": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 50.987447,
   "lon": -118.1921,
   "long": "Kovach parkrun",
@@ -14690,7 +14690,7 @@
  "llanishenpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.529533,
   "lon": -3.196302,
   "long": "Llanishen Park parkrun",
@@ -15342,7 +15342,7 @@
  "maidenhead": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.51095,
   "lon": -0.712135,
   "long": "Maidenhead parkrun",
@@ -15499,7 +15499,7 @@
  "mamquamspawningtrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.730891,
   "lon": -123.134596,
   "long": "Mamquam Spawning Trail parkrun",
@@ -15956,7 +15956,7 @@
  "matsquitrailregional": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.12229,
   "lon": -122.300786,
   "long": "Matsqui Trail Regional parkrun",
@@ -16415,7 +16415,7 @@
  "mileend": {
   "built_by": "v0.10.0",
   "distance_m": 5638,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.518169,
   "lon": -0.033946,
   "long": "Mile End parkrun",
@@ -16716,7 +16716,7 @@
  "molevalley": {
   "built_by": "v0.10.0",
   "distance_m": 4625,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.248259,
   "lon": -0.330645,
   "long": "Mole Valley parkrun",
@@ -17266,7 +17266,7 @@
  "mundy": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.261576,
   "lon": -122.834541,
   "long": "Mundy parkrun",
@@ -17912,7 +17912,7 @@
  "noelboothcommunity": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.065838,
   "lon": -122.66133,
   "long": "Noel Booth Community parkrun",
@@ -18562,7 +18562,7 @@
  "okanagan": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.883293,
   "lon": -119.456654,
   "long": "Okanagan parkrun",
@@ -18574,7 +18574,7 @@
  "okanaganrailtrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 50.227507,
   "lon": -119.2817,
   "long": "Okanagan Rail Trail parkrun",
@@ -19124,7 +19124,7 @@
  "pabianice": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 51.65346,
   "lon": 19.319923,
   "long": "parkrun Pabianice",
@@ -19196,7 +19196,7 @@
  "palacksiazecy": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 51.612815,
   "lon": 15.324597,
   "long": "parkrun Pa\u0142ac Ksi\u0105\u017c\u0119cy",
@@ -19820,7 +19820,7 @@
  "penticton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.502306,
   "lon": -119.597222,
   "long": "Penticton parkrun",
@@ -21483,7 +21483,7 @@
  "richmondolympic": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.184871,
   "lon": -123.138582,
   "long": "Richmond Olympic parkrun",
@@ -21676,7 +21676,7 @@
  "riversidekamloops": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 50.678505,
   "lon": -120.336451,
   "long": "Riverside parkrun, Kamloops",
@@ -23030,7 +23030,7 @@
  "shawniganhills": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 48.655546,
   "lon": -123.650306,
   "long": "Shawnigan Hills parkrun",
@@ -23042,7 +23042,7 @@
  "sheepriver": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 50.722089,
   "lon": -113.979312,
   "long": "Sheep River parkrun",
@@ -23677,7 +23677,7 @@
  "southend": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.523431,
   "lon": 0.787526,
   "long": "Southend parkrun",
@@ -23856,7 +23856,7 @@
  "spanishbanksbeach": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.275962,
   "lon": -123.213802,
   "long": "Spanish Banks Beach parkrun",
@@ -24357,7 +24357,7 @@
  "stockleycountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.51492,
   "lon": -0.458739,
   "long": "Stockley Country parkrun",
@@ -24535,7 +24535,7 @@
  "strathconaisland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 50.037613,
   "lon": -110.652522,
   "long": "Strathcona Island parkrun",
@@ -25630,7 +25630,7 @@
  "thorneybaybeach": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.513523,
   "lon": 0.586015,
   "long": "Thorney Bay Beach parkrun",
@@ -26288,7 +26288,7 @@
  "tyneheadregional": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 49.184318,
   "lon": -122.756237,
   "long": "Tynehead Regional parkrun",
@@ -27490,7 +27490,7 @@
  "wascana": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-27",
+  "last_tried": "2026-12-16",
   "lat": 50.430422,
   "lon": -104.60409,
   "long": "Wascana parkrun",
@@ -28818,7 +28818,7 @@
  "wormwoodscrubs": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-16",
   "lat": 51.520412,
   "lon": -0.238523,
   "long": "Wormwood Scrubs parkrun",
