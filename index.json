@@ -38,7 +38,7 @@
  "aberbeeg": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.711165,
   "lon": -3.144286,
   "long": "Aberbeeg parkrun",
@@ -50,7 +50,7 @@
  "aberdare": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.718796,
   "lon": -3.460089,
   "long": "Aberdare parkrun",
@@ -98,7 +98,7 @@
  "abingdon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.667957,
   "lon": -1.277429,
   "long": "Abingdon parkrun",
@@ -737,7 +737,7 @@
  "aruwrittle": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.73677,
   "lon": 0.422687,
   "long": "ARU Writtle parkrun",
@@ -1301,7 +1301,7 @@
  "barclay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.759056,
   "lon": -0.019442,
   "long": "Barclay parkrun",
@@ -2004,7 +2004,7 @@
  "berkeleygreen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.690962,
   "lon": -2.497513,
   "long": "Berkeley Green parkrun",
@@ -2221,7 +2221,7 @@
  "billericay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.632966,
   "lon": 0.417446,
   "long": "Billericay parkrun",
@@ -2774,7 +2774,7 @@
  "brabrand": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 56.165699,
   "lon": 10.141282,
   "long": "Brabrand parkrun",
@@ -3729,7 +3729,7 @@
  "bygholm": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 55.864821,
   "lon": 9.826912,
   "long": "Bygholm parkrun",
@@ -4212,7 +4212,7 @@
  "cassiobury": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.657677,
   "lon": -0.406335,
   "long": "Cassiobury parkrun",
@@ -4653,7 +4653,7 @@
  "chelmsfordcentral": {
   "built_by": "v0.10.0",
   "distance_m": 4435,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.732577,
   "lon": 0.464945,
   "long": "Chelmsford Central parkrun",
@@ -4930,7 +4930,7 @@
  "churchmead": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.667191,
   "lon": -0.614472,
   "long": "Church Mead parkrun",
@@ -6201,7 +6201,7 @@
  "cwmbran": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.640709,
   "lon": -3.007679,
   "long": "Cwmbran parkrun",
@@ -6213,7 +6213,7 @@
  "cycleroute43ystalyfera": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.755941,
   "lon": -3.789728,
   "long": "Cycle Route 43 parkrun, Ystalyfera",
@@ -8164,7 +8164,7 @@
  "faelledparken": {
   "built_by": "v0.10.0",
   "distance_m": 5317,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 55.701775,
   "lon": 12.568917,
   "long": "F\u00e6lledparken parkrun",
@@ -8946,7 +8946,7 @@
  "fuglsangso": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 56.156235,
   "lon": 8.954318,
   "long": "Fuglsang S\u00f8 parkrun",
@@ -9029,7 +9029,7 @@
  "gadebridge": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.758909,
   "lon": -0.473542,
   "long": "Gadebridge parkrun",
@@ -9545,7 +9545,7 @@
  "gnoll": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.661114,
   "lon": -3.788616,
   "long": "Gnoll parkrun",
@@ -10190,7 +10190,7 @@
  "grovelands": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.633076,
   "lon": -0.113769,
   "long": "Grovelands parkrun, Enfield",
@@ -10281,7 +10281,7 @@
  "gunpowder": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.676037,
   "lon": -0.000831,
   "long": "Gunpowder parkrun",
@@ -10606,7 +10606,7 @@
  "harcourthill": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.739369,
   "lon": -1.295191,
   "long": "Harcourt Hill parkrun",
@@ -11556,7 +11556,7 @@
  "holbaekfaelled": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 55.708668,
   "lon": 11.740032,
   "long": "Holb\u00e6k F\u00e6lled parkrun",
@@ -11627,7 +11627,7 @@
  "holywellkinggeorgevplayingfields": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.641774,
   "lon": -0.416964,
   "long": "Holywell King George V Playing Fields parkrun",
@@ -11723,7 +11723,7 @@
  "horspath": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.737281,
   "lon": -1.188165,
   "long": "Horspath parkrun",
@@ -13659,7 +13659,7 @@
  "lahdensatama": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 60.991561,
   "lon": 25.645077,
   "long": "Lahden satama parkrun",
@@ -14198,7 +14198,7 @@
  "leavesdencountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.704924,
   "lon": -0.403599,
   "long": "Leavesden Country parkrun",
@@ -15187,7 +15187,7 @@
  "lydney": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.721613,
   "lon": -2.52648,
   "long": "Lydney parkrun",
@@ -15223,7 +15223,7 @@
  "lyngby": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 55.77637,
   "lon": 12.49826,
   "long": "Lyngby parkrun",
@@ -16319,7 +16319,7 @@
  "merthyr": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.73896,
   "lon": -3.375658,
   "long": "Merthyr parkrun",
@@ -16451,7 +16451,7 @@
  "milfordwaterfront": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.710763,
   "lon": -5.031507,
   "long": "Milford Waterfront parkrun",
@@ -17853,7 +17853,7 @@
  "nibe": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 56.987144,
   "lon": 9.654837,
   "long": "Nibe parkrun",
@@ -17985,7 +17985,7 @@
  "nordrefaelled": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 56.48583,
   "lon": 10.031231,
   "long": "Nordre F\u00e6lled parkrun, Randers",
@@ -18359,7 +18359,7 @@
  "oakhill": {
   "built_by": "v0.10.0",
   "distance_m": 5495,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.637718,
   "lon": -0.153744,
   "long": "Oak Hill parkrun",
@@ -19317,7 +19317,7 @@
  "parccoedgwilym": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.697844,
   "lon": -3.880411,
   "long": "Parc Coed Gwilym parkrun",
@@ -19725,7 +19725,7 @@
  "penallta": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.644889,
   "lon": -3.245679,
   "long": "Penallta parkrun",
@@ -20375,7 +20375,7 @@
  "pontypool": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.699213,
   "lon": -3.028573,
   "long": "Pontypool parkrun",
@@ -20906,7 +20906,7 @@
  "puolarmaari": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 60.177056,
   "lon": 24.697029,
   "long": "Puolarmaari parkrun",
@@ -21881,7 +21881,7 @@
  "rodingvalley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.638607,
   "lon": 0.066415,
   "long": "Roding Valley parkrun",
@@ -22624,7 +22624,7 @@
  "sandywater": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.680293,
   "lon": -4.174644,
   "long": "Sandy Water parkrun",
@@ -23857,7 +23857,7 @@
  "southwoodhamferrers": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.631642,
   "lon": 0.613014,
   "long": "South Woodham Ferrers parkrun",
@@ -24094,7 +24094,7 @@
  "stalbans": {
   "built_by": "v0.10.0",
   "distance_m": 5361,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.75193,
   "lon": -0.355371,
   "long": "St Albans parkrun",
@@ -24418,7 +24418,7 @@
  "stonehouse": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.752554,
   "lon": -2.287804,
   "long": "Stonehouse parkrun",
@@ -24502,7 +24502,7 @@
  "stratfordparkstroud": {
   "built_by": "v0.10.0",
   "distance_m": 5738,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.74897,
   "lon": -2.225007,
   "long": "Stratford Park parkrun, Stroud",
@@ -25811,7 +25811,7 @@
  "tokoinranta": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 60.180235,
   "lon": 24.946594,
   "long": "Tokoinranta parkrun",
@@ -26518,7 +26518,7 @@
  "universityparks": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.761468,
   "lon": -1.251068,
   "long": "University Parks parkrun",
@@ -26616,7 +26616,7 @@
  "urheilupuisto": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 60.442292,
   "lon": 22.259078,
   "long": "Urheilupuisto parkrun",
@@ -28867,7 +28867,7 @@
  "wotton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 51.633149,
   "lon": -2.368786,
   "long": "Wotton parkrun",
