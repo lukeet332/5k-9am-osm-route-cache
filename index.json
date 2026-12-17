@@ -122,7 +122,7 @@
  "aeforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.195188,
   "lon": -3.599889,
   "long": "Ae Forest parkrun",
@@ -796,7 +796,7 @@
  "ashingtoncommunitywoodland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.190433,
   "lon": -1.572397,
   "long": "Ashington Community Woodland parkrun",
@@ -1061,7 +1061,7 @@
  "ayr": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.436189,
   "lon": -4.624316,
   "long": "Ayr parkrun",
@@ -1765,7 +1765,7 @@
  "beecraigscountrypark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.950217,
   "lon": -3.591206,
   "long": "Beecraigs Country Park parkrun",
@@ -2534,7 +2534,7 @@
  "blythlinks": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.106922,
   "lon": -1.499456,
   "long": "Blyth Links parkrun",
@@ -4140,7 +4140,7 @@
  "carlislepark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.165172,
   "lon": -1.691159,
   "long": "Carlisle Park parkrun, Morpeth",
@@ -4858,7 +4858,7 @@
  "christie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.123837,
   "lon": -6.671908,
   "long": "Christie parkrun",
@@ -6046,7 +6046,7 @@
  "crichton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.050773,
   "lon": -3.594589,
   "long": "Crichton parkrun",
@@ -6141,7 +6141,7 @@
  "cuningarloop": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.84069,
   "lon": -4.201428,
   "long": "Cuningar Loop parkrun",
@@ -6465,7 +6465,7 @@
  "deancastlecountrypark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.622901,
   "lon": -4.482932,
   "long": "Dean Castle Country Park parkrun",
@@ -7008,7 +7008,7 @@
  "drumchapel": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.91688,
   "lon": -4.350674,
   "long": "Drumchapel parkrun",
@@ -7020,7 +7020,7 @@
  "drumlanrigcastle": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.27479,
   "lon": -3.808622,
   "long": "Drumlanrig Castle parkrun",
@@ -7032,7 +7032,7 @@
  "drumpelliercountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.871588,
   "lon": -4.065615,
   "long": "Drumpellier Country parkrun",
@@ -7044,7 +7044,7 @@
  "druridgebay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.292765,
   "lon": -1.572348,
   "long": "Druridge Bay parkrun",
@@ -7694,7 +7694,7 @@
  "eglinton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.643935,
   "lon": -4.669662,
   "long": "Eglinton parkrun",
@@ -7778,7 +7778,7 @@
  "elderpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.863235,
   "lon": -4.32197,
   "long": "Elder Park parkrun",
@@ -8030,7 +8030,7 @@
  "erskinewaterfront": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.907749,
   "lon": -4.447774,
   "long": "Erskine Waterfront parkrun",
@@ -9364,7 +9364,7 @@
  "girvanprom": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.243994,
   "lon": -4.862538,
   "long": "Girvan Prom parkrun",
@@ -10893,7 +10893,7 @@
  "haylodge": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.651659,
   "lon": -3.199586,
   "long": "Hay Lodge parkrun",
@@ -11535,6 +11535,18 @@
   "lat": -32.601434,
   "lon": 26.917929,
   "long": "Hogsback parkrun",
+  "relation_m": null,
+  "source": null,
+  "status": "gap",
+  "trace_m": null
+ },
+ "hokitikariver": {
+  "built_by": "v0.10.0",
+  "distance_m": null,
+  "last_tried": "2026-12-17",
+  "lat": -42.719698,
+  "lon": 170.960419,
+  "long": "Hokitika River parkrun",
   "relation_m": null,
   "source": null,
   "status": "gap",
@@ -13227,7 +13239,7 @@
  "kirkharlecourtyard": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.136742,
   "lon": -1.977584,
   "long": "Kirkharle Courtyard parkrun",
@@ -13838,7 +13850,7 @@
  "lanarkmoor": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.666318,
   "lon": -3.750284,
   "long": "Lanark Moor parkrun",
@@ -13957,7 +13969,7 @@
  "largsprom": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.802062,
   "lon": -4.873064,
   "long": "Largs Prom parkrun",
@@ -14329,7 +14341,7 @@
  "levengrove": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.940721,
   "lon": -4.57567,
   "long": "Levengrove parkrun",
@@ -14447,7 +14459,7 @@
  "limeparkplayingfields": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.123827,
   "lon": -6.32179,
   "long": "Limepark Playing Fields parkrun",
@@ -14532,7 +14544,7 @@
  "linwood": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.854033,
   "lon": -4.505078,
   "long": "Linwood parkrun",
@@ -17122,7 +17134,7 @@
  "mountstuart": {
   "built_by": "v0.10.0",
   "distance_m": 4771,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.792888,
   "lon": -5.019453,
   "long": "Mount Stuart parkrun",
@@ -17648,7 +17660,7 @@
  "newbigginbythesea": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.185215,
   "lon": -1.505386,
   "long": "Newbiggin-by-the-Sea parkrun",
@@ -18874,7 +18886,7 @@
  "oriam": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.909754,
   "lon": -3.31715,
   "long": "Oriam parkrun",
@@ -19184,7 +19196,7 @@
  "palaceriggcountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.937089,
   "lon": -3.949289,
   "long": "Palacerigg Country parkrun",
@@ -20253,7 +20265,7 @@
  "polkemmetcountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.866214,
   "lon": -3.720256,
   "long": "Polkemmet Country parkrun",
@@ -20265,7 +20277,7 @@
  "pollok": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.82992,
   "lon": -4.307882,
   "long": "Pollok parkrun, Glasgow",
@@ -20627,7 +20639,7 @@
  "portrush": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.204638,
   "lon": -6.648788,
   "long": "Portrush parkrun",
@@ -21046,7 +21058,7 @@
  "queensglasgow": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.833509,
   "lon": -4.270076,
   "long": "Queen\u2019s parkrun, Glasgow",
@@ -21446,7 +21458,7 @@
  "rhodes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-16",
+  "last_tried": "2026-12-17",
   "lat": -33.847462,
   "lon": 151.081803,
   "long": "Rhodes parkrun",
@@ -21652,7 +21664,7 @@
  "riversideballymoney": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.069,
   "lon": -6.507566,
   "long": "Riverside parkrun, Ballymoney",
@@ -22227,7 +22239,7 @@
  "ruchill": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.884538,
   "lon": -4.276162,
   "long": "Ruchill parkrun",
@@ -23485,7 +23497,7 @@
  "skipton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-16",
+  "last_tried": "2026-12-17",
   "lat": 53.961331,
   "lon": -2.030004,
   "long": "Skipton parkrun",
@@ -23952,7 +23964,7 @@
  "springburn": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.889857,
   "lon": -4.224823,
   "long": "Springburn parkrun, Glasgow",
@@ -24524,7 +24536,7 @@
  "strathclyde": {
   "built_by": "v0.10.0",
   "distance_m": 3917,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.789631,
   "lon": -4.031425,
   "long": "Strathclyde parkrun",
@@ -25485,7 +25497,7 @@
  "thepastures": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.418455,
   "lon": -1.705393,
   "long": "The Pastures parkrun",
@@ -25822,7 +25834,7 @@
  "tollcross": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.847494,
   "lon": -4.179461,
   "long": "Tollcross parkrun, Glasgow",
@@ -26000,7 +26012,7 @@
  "toyen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-16",
+  "last_tried": "2026-12-17",
   "lat": 59.919427,
   "lon": 10.77791,
   "long": "T\u00f8yen parkrun",
@@ -26144,7 +26156,7 @@
  "troon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.541413,
   "lon": -4.670058,
   "long": "Troon parkrun",
@@ -26890,7 +26902,7 @@
  "victoria": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.877504,
   "lon": -4.332347,
   "long": "Victoria parkrun, Glasgow",
@@ -27010,7 +27022,7 @@
  "vogrie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.856879,
   "lon": -2.995012,
   "long": "Vogrie parkrun",
@@ -27191,7 +27203,7 @@
  "wallaceneuk": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.585864,
   "lon": -2.448162,
   "long": "Wallaceneuk parkrun",
@@ -27813,7 +27825,7 @@
  "westbaydunoon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.944993,
   "lon": -4.924285,
   "long": "West Bay parkrun, Dunoon",
@@ -28219,7 +28231,7 @@
  "whitleybay": {
   "built_by": "v0.10.0",
   "distance_m": 4643,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.048875,
   "lon": -1.448736,
   "long": "Whitley Bay parkrun",
@@ -28375,7 +28387,7 @@
  "wiltonlodgepark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-28",
+  "last_tried": "2026-12-17",
   "lat": 55.422268,
   "lon": -2.802641,
   "long": "Wilton Lodge Park parkrun",
