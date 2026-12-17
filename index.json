@@ -928,7 +928,7 @@
  "augustow": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.827144,
   "lon": 22.999649,
   "long": "parkrun August\u00f3w",
@@ -1541,7 +1541,7 @@
  "bayeastgarden": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 1.294155,
   "lon": 103.866771,
   "long": "Bay East Garden parkrun",
@@ -1740,9 +1740,9 @@
  "bedokreservoir": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
-  "lat": 1.340544,
-  "lon": 103.920588,
+  "last_tried": "2026-12-17",
+  "lat": 1.33932,
+  "lon": 103.923257,
   "long": "Bedok Reservoir parkrun",
   "relation_m": null,
   "source": null,
@@ -1956,7 +1956,7 @@
  "benguelacove": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.346162,
   "lon": 19.132696,
   "long": "Benguela Cove parkrun",
@@ -2088,7 +2088,7 @@
  "bettysbay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.351851,
   "lon": 18.926615,
   "long": "Betty\u2019s Bay parkrun",
@@ -2329,7 +2329,7 @@
  "bishan": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 1.360729,
   "lon": 103.850291,
   "long": "Bishan parkrun",
@@ -2606,7 +2606,7 @@
  "bongamereserve": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.18203,
   "lon": 21.752808,
   "long": "Bon Game Reserve parkrun",
@@ -2642,7 +2642,7 @@
  "borytucholskietlen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.6113,
   "lon": 18.251111,
   "long": "parkrun Bory Tucholskie, Tle\u0144",
@@ -2953,7 +2953,7 @@
  "bredasdorp": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.533186,
   "lon": 20.028241,
   "long": "Bredasdorp parkrun",
@@ -3801,7 +3801,7 @@
  "caledongolfcourse": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.235934,
   "lon": 19.433708,
   "long": "Caledon Golf Course parkrun",
@@ -4020,7 +4020,7 @@
  "capeagulhas": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.820522,
   "lon": 20.028127,
   "long": "Cape Agulhas parkrun",
@@ -4605,7 +4605,7 @@
  "charzykowy": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.736041,
   "lon": 17.508248,
   "long": "parkrun Charzykowy",
@@ -6165,7 +6165,7 @@
  "curromosselbayschool": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.192672,
   "lon": 22.110286,
   "long": "Curro Mossel Bay School parkrun",
@@ -7321,7 +7321,7 @@
  "dzierzgon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.922711,
   "lon": 19.342589,
   "long": "parkrun Dzierzgo\u0144",
@@ -7382,7 +7382,7 @@
  "eastcoastpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 1.294954,
   "lon": 103.893129,
   "long": "East Coast Park parkrun",
@@ -7754,7 +7754,7 @@
  "ekomarina": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.875029,
   "lon": 21.316257,
   "long": "parkrun Ekomarina",
@@ -7826,7 +7826,7 @@
  "elk": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.815245,
   "lon": 22.354226,
   "long": "parkrun E\u0142k",
@@ -8187,7 +8187,7 @@
  "faktoria": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.253727,
   "lon": 18.630825,
   "long": "parkrun Faktoria",
@@ -8477,7 +8477,7 @@
  "fishhoek": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.120577,
   "lon": 18.398581,
   "long": "Fish Hoek parkrun",
@@ -9185,7 +9185,7 @@
  "gdansk": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.41428,
   "lon": 18.6017,
   "long": "parkrun Gda\u0144sk",
@@ -9197,7 +9197,7 @@
  "gdanskpoludnie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.316715,
   "lon": 18.576999,
   "long": "parkrun Gda\u0144sk-Po\u0142udnie",
@@ -9209,7 +9209,7 @@
  "gdynia": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.502632,
   "lon": 18.558699,
   "long": "parkrun Gdynia",
@@ -10154,7 +10154,7 @@
  "groeneweide": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.589826,
   "lon": 19.404299,
   "long": "Groeneweide parkrun",
@@ -10726,7 +10726,7 @@
  "hartenboschvillage": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.112649,
   "lon": 22.106174,
   "long": "Hart & Bosch Village parkrun",
@@ -11158,7 +11158,7 @@
  "hermanus": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.397417,
   "lon": 19.215074,
   "long": "Hermanus parkrun",
@@ -11675,7 +11675,7 @@
  "hopkinsland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.392084,
   "lon": 20.838376,
   "long": "Hopkins Land parkrun",
@@ -12360,7 +12360,7 @@
  "jeziorogorne": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.081372,
   "lon": 21.379051,
   "long": "parkrun Jezioro G\u00f3rne, K\u0119trzyn",
@@ -13371,7 +13371,7 @@
  "knysna": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.045911,
   "lon": 23.06934,
   "long": "Knysna parkrun",
@@ -13395,7 +13395,7 @@
  "kolobrzeg": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.184504,
   "lon": 15.575563,
   "long": "parkrun Ko\u0142obrzeg",
@@ -13455,7 +13455,7 @@
  "koszalin": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.179399,
   "lon": 16.210552,
   "long": "parkrun Koszalin",
@@ -14114,7 +14114,7 @@
  "laszlocieniec": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.550412,
   "lon": 16.019818,
   "long": "parkrun Las Z\u0142ocieniec",
@@ -15500,7 +15500,7 @@
  "malyjeziorak": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.596551,
   "lon": 19.553879,
   "long": "parkrun Ma\u0142y Jeziorak",
@@ -18709,7 +18709,7 @@
  "olsztyn": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.776228,
   "lon": 20.481014,
   "long": "parkrun Olsztyn",
@@ -19487,7 +19487,7 @@
  "parkmiejskiwejherowo": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.598679,
   "lon": 18.235979,
   "long": "parkrun Park Miejski, Wejherowo",
@@ -19499,7 +19499,7 @@
  "parkmodrzewie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.18425,
   "lon": 19.392936,
   "long": "parkrun Park Modrzewie",
@@ -21422,7 +21422,7 @@
  "rezerwatstrzelnica": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.130316,
   "lon": 17.95747,
   "long": "parkrun Rezerwat Strzelnica",
@@ -22276,7 +22276,7 @@
  "rumia": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.574728,
   "lon": 18.395666,
   "long": "parkrun Rumia",
@@ -24274,7 +24274,7 @@
  "stfrancis": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.162285,
   "lon": 24.815401,
   "long": "St Francis parkrun",
@@ -24322,7 +24322,7 @@
  "stilbaaiwestbeach": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.383798,
   "lon": 21.422696,
   "long": "Stilbaai West Beach parkrun",
@@ -24875,7 +24875,7 @@
  "swidwin": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.765955,
   "lon": 15.774565,
   "long": "parkrun \u015awidwin",
@@ -24887,7 +24887,7 @@
  "swinoujscie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.915451,
   "lon": 14.25818,
   "long": "parkrun \u015awinouj\u015bcie",
@@ -24911,7 +24911,7 @@
  "szczecinek": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 53.700942,
   "lon": 16.693575,
   "long": "parkrun Szczecinek",
@@ -25162,7 +25162,7 @@
  "tczew": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.090568,
   "lon": 18.802342,
   "long": "parkrun Tczew",
@@ -27874,7 +27874,7 @@
  "westcoastpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 1.297454,
   "lon": 103.762915,
   "long": "West Coast Park parkrun",
@@ -28987,7 +28987,7 @@
  "wzniesienieosowy": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.435529,
   "lon": 18.472494,
   "long": "parkrun Wzniesienie Osowy",
@@ -29313,7 +29313,7 @@
  "zamekwmalborku": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": 54.038562,
   "lon": 19.025207,
   "long": "parkrun Zamek w Malborku",
@@ -29325,7 +29325,7 @@
  "zandvlei": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-11-29",
+  "last_tried": "2026-12-17",
   "lat": -34.098764,
   "lon": 18.469422,
   "long": "Zandvlei parkrun",
