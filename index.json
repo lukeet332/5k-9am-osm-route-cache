@@ -86,7 +86,7 @@
  "aberystwyth": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.414546,
   "lon": -4.080401,
   "long": "Aberystwyth parkrun",
@@ -1073,7 +1073,7 @@
  "babbsmill": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.489833,
   "lon": -1.746034,
   "long": "Babbs Mill parkrun",
@@ -1673,7 +1673,7 @@
  "becclesquay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.465352,
   "lon": 1.565277,
   "long": "Beccles Quay parkrun",
@@ -1752,7 +1752,7 @@
  "bedworth": {
   "built_by": "v0.10.0",
   "distance_m": 5204,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.476054,
   "lon": -1.47027,
   "long": "Bedworth parkrun",
@@ -1968,7 +1968,7 @@
  "bensyardely": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.375707,
   "lon": 0.291723,
   "long": "Ben\u2019s Yard parkrun, Ely",
@@ -2341,7 +2341,7 @@
  "bittesbycountrypark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.466983,
   "lon": -1.2654,
   "long": "Bittesby Country Park parkrun",
@@ -2735,6 +2735,18 @@
   "status": "gap",
   "trace_m": null
  },
+ "bournewood": {
+  "built_by": "v0.10.0",
+  "distance_m": null,
+  "last_tried": "2026-12-18",
+  "lat": 52.771315,
+  "lon": -0.401161,
+  "long": "Bourne Wood parkrun",
+  "relation_m": null,
+  "source": null,
+  "status": "gap",
+  "trace_m": null
+ },
  "bowen": {
   "built_by": "v0.10.0",
   "distance_m": null,
@@ -2894,7 +2906,7 @@
  "brandoncountrypark": {
   "built_by": "v0.10.0",
   "distance_m": 5249,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.436339,
   "lon": 0.625877,
   "long": "Brandon Country Park parkrun",
@@ -3133,7 +3145,7 @@
  "brixworthcountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.318576,
   "lon": -0.895675,
   "long": "Brixworth Country parkrun",
@@ -3334,7 +3346,7 @@
  "brueton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.406754,
   "lon": -1.764593,
   "long": "Brueton parkrun",
@@ -3442,7 +3454,7 @@
  "bughunterwaters": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.28625,
   "lon": 0.065252,
   "long": "Bug Hunter Waters parkrun",
@@ -3947,7 +3959,7 @@
  "cannonhill": {
   "built_by": "v0.10.0",
   "distance_m": 5249,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.452637,
   "lon": -1.89997,
   "long": "Cannon Hill parkrun, Birmingham",
@@ -5397,7 +5409,7 @@
  "coftonpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.385054,
   "lon": -1.993867,
   "long": "Cofton Park parkrun",
@@ -5771,7 +5783,7 @@
  "corby": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.493879,
   "lon": -0.691774,
   "long": "Corby parkrun",
@@ -5927,7 +5939,7 @@
  "coventry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.39172,
   "lon": -1.524026,
   "long": "Coventry parkrun",
@@ -6441,7 +6453,7 @@
  "daventry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.262374,
   "lon": -1.15732,
   "long": "Daventry parkrun",
@@ -7068,7 +7080,7 @@
  "dudley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.490027,
   "lon": -2.134568,
   "long": "Dudley parkrun",
@@ -7622,7 +7634,7 @@
  "edgbastonreservoir": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.476722,
   "lon": -1.936437,
   "long": "Edgbaston Reservoir parkrun",
@@ -8826,7 +8838,7 @@
  "franksfarm": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.252306,
   "lon": -0.079185,
   "long": "Frank\u2019s Farm parkrun",
@@ -10813,7 +10825,7 @@
  "hastingshighschool": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.53526,
   "lon": -1.356127,
   "long": "Hastings High School parkrun",
@@ -11568,7 +11580,7 @@
  "holbrooks": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.439154,
   "lon": -1.509052,
   "long": "Holbrooks parkrun",
@@ -11882,7 +11894,7 @@
  "huntingdon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.330591,
   "lon": -0.213662,
   "long": "Huntingdon parkrun",
@@ -12098,7 +12110,7 @@
  "irchestercountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.285076,
   "lon": -0.673649,
   "long": "Irchester Country parkrun",
@@ -12947,7 +12959,7 @@
  "kettering": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.384226,
   "lon": -0.710653,
   "long": "Kettering parkrun",
@@ -14186,7 +14198,7 @@
  "leamington": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.28714,
   "lon": -1.504655,
   "long": "Leamington parkrun",
@@ -14617,7 +14629,7 @@
  "littleport": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.463048,
   "lon": 0.299342,
   "long": "Littleport parkrun",
@@ -14679,7 +14691,7 @@
  "llanerchaeron": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.220443,
   "lon": -4.235798,
   "long": "Llanerchaeron parkrun",
@@ -15572,7 +15584,7 @@
  "manorfieldwhittlesey": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.551869,
   "lon": -0.125941,
   "long": "Manor Field parkrun, Whittlesey",
@@ -15668,7 +15680,7 @@
  "march": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.550069,
   "lon": 0.086208,
   "long": "March parkrun",
@@ -15801,7 +15813,7 @@
  "marketharborough": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.474487,
   "lon": -0.924979,
   "long": "Market Harborough parkrun",
@@ -16968,7 +16980,7 @@
  "mortimerforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.353284,
   "lon": -2.773078,
   "long": "Mortimer Forest parkrun",
@@ -17793,7 +17805,7 @@
  "newtown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.514658,
   "lon": -3.319012,
   "long": "Newtown parkrun",
@@ -18058,7 +18070,7 @@
  "northampton": {
   "built_by": "v0.10.0",
   "distance_m": 4021,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.248143,
   "lon": -0.884445,
   "long": "Northampton parkrun",
@@ -18370,7 +18382,7 @@
  "oaklands": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.466391,
   "lon": -1.818013,
   "long": "Oaklands parkrun",
@@ -21083,7 +21095,7 @@
  "queensway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.30484,
   "lon": -0.724143,
   "long": "Queensway parkrun",
@@ -22252,7 +22264,7 @@
  "rugby": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.37318,
   "lon": -1.238464,
   "long": "Rugby parkrun",
@@ -22612,7 +22624,7 @@
  "sandwellvalley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.521531,
   "lon": -1.97579,
   "long": "Sandwell Valley parkrun",
@@ -22971,7 +22983,7 @@
  "severnvalleycountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.453316,
   "lon": -2.364842,
   "long": "Severn Valley Country parkrun",
@@ -23413,7 +23425,7 @@
  "sixfieldsupton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.228528,
   "lon": -0.942236,
   "long": "Sixfields Upton parkrun",
@@ -24513,7 +24525,7 @@
  "stratforduponavon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.184998,
   "lon": -1.701445,
   "long": "Stratford-upon-Avon parkrun",
@@ -25522,7 +25534,7 @@
  "theplens": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.446215,
   "lon": -0.81857,
   "long": "The Plens parkrun",
@@ -27008,6 +27020,18 @@
   "status": "gap",
   "trace_m": null
  },
+ "vik": {
+  "built_by": "v0.10.0",
+  "distance_m": null,
+  "last_tried": "2026-12-18",
+  "lat": 61.080202,
+  "lon": 6.575042,
+  "long": "Vik parkrun",
+  "relation_m": null,
+  "source": null,
+  "status": "gap",
+  "trace_m": null
+ },
  "vingis": {
   "built_by": "v0.10.0",
   "distance_m": null,
@@ -27491,7 +27515,7 @@
  "warwickracecourse": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.280789,
   "lon": -1.595954,
   "long": "Warwick Racecourse parkrun",
@@ -27970,7 +27994,7 @@
  "weststowcountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.311579,
   "lon": 0.640728,
   "long": "West Stow Country parkrun",
@@ -28687,7 +28711,7 @@
  "woodgatevalleycountrypark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.449447,
   "lon": -2.005952,
   "long": "Woodgate Valley Country Park parkrun",
@@ -28783,7 +28807,7 @@
  "worcesterpitchcroft": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.201513,
   "lon": -2.231964,
   "long": "Worcester Pitchcroft parkrun",
@@ -28963,7 +28987,7 @@
  "wyreforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-18",
   "lat": 52.365002,
   "lon": -2.369798,
   "long": "Wyre Forest parkrun",
