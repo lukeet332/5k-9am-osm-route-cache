@@ -26,7 +26,7 @@
  "abbotswood": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.844164,
   "lon": 0.211797,
   "long": "Abbot\u2019s Wood parkrun",
@@ -62,7 +62,7 @@
  "aberdeen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.173898,
   "lon": -2.086256,
   "long": "Aberdeen parkrun",
@@ -521,7 +521,7 @@
  "anagachwoods": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.327939,
   "lon": -3.602646,
   "long": "Anagach Woods parkrun",
@@ -1013,9 +1013,9 @@
  "aviemore": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
-  "lat": 57.205275,
-  "lon": -3.818635,
+  "last_tried": "2026-12-19",
+  "lat": 57.205084,
+  "lon": -3.814187,
   "long": "Aviemore parkrun",
   "relation_m": null,
   "source": null,
@@ -1824,7 +1824,7 @@
  "belladrum": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.439282,
   "lon": -4.46818,
   "long": "Belladrum parkrun",
@@ -2100,7 +2100,7 @@
  "bevendeandown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.844709,
   "lon": -0.107027,
   "long": "Bevendean Down parkrun",
@@ -2450,7 +2450,7 @@
  "blandford": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.863122,
   "lon": -2.16627,
   "long": "Blandford parkrun",
@@ -2546,7 +2546,7 @@
  "bognorregis": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.786913,
   "lon": -0.668305,
   "long": "Bognor Regis parkrun",
@@ -3013,7 +3013,7 @@
  "bressay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 60.158081,
   "lon": -1.119683,
   "long": "Bressay parkrun",
@@ -3085,7 +3085,7 @@
  "brighton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.84214,
   "lon": -0.172498,
   "long": "Brighton & Hove parkrun",
@@ -3121,7 +3121,7 @@
  "brimstage": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 53.33616,
   "lon": -3.043234,
   "long": "Brimstage parkrun",
@@ -3205,7 +3205,7 @@
  "brockenhurst": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.80824,
   "lon": -1.642299,
   "long": "Brockenhurst parkrun",
@@ -3370,7 +3370,7 @@
  "brunswickpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 52.556155,
   "lon": -2.009344,
   "long": "Brunswick Park parkrun",
@@ -4332,7 +4332,7 @@
  "castlewoods": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.076082,
   "lon": -2.784634,
   "long": "Castle Woods parkrun",
@@ -4750,7 +4750,7 @@
  "chichester": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.846182,
   "lon": -0.777535,
   "long": "Chichester parkrun",
@@ -6011,7 +6011,7 @@
  "crathescastle": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.061178,
   "lon": -2.440954,
   "long": "Crathes Castle parkrun",
@@ -6960,7 +6960,7 @@
  "downslinkshorehambysea": {
   "built_by": "v0.10.0",
   "distance_m": 5893,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.844722,
   "lon": -0.286738,
   "long": "Downs Link parkrun, Shoreham-by-Sea",
@@ -7370,7 +7370,7 @@
  "eastbrighton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.818691,
   "lon": -0.099373,
   "long": "East Brighton parkrun",
@@ -7826,7 +7826,7 @@
  "elgin": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.653393,
   "lon": -3.313072,
   "long": "Elgin parkrun",
@@ -7874,7 +7874,7 @@
  "ellon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.359262,
   "lon": -2.056968,
   "long": "Ellon parkrun",
@@ -8247,7 +8247,7 @@
  "fareham": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.848448,
   "lon": -1.167385,
   "long": "Fareham parkrun",
@@ -8285,7 +8285,7 @@
  "faskallyforest": {
   "built_by": "v0.10.0",
   "distance_m": 4799,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 56.7118,
   "lon": -3.767296,
   "long": "Faskally Forest parkrun",
@@ -8320,7 +8320,7 @@
  "feldyroofitnesstrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 56.622075,
   "lon": -3.875777,
   "long": "FeldyRoo Fitness Trail parkrun",
@@ -8718,7 +8718,7 @@
  "forfarloch": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 56.642663,
   "lon": -2.908213,
   "long": "Forfar Loch parkrun",
@@ -8790,7 +8790,7 @@
  "fortwilliam": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 56.851484,
   "lon": -4.999161,
   "long": "Fort William parkrun",
@@ -9916,7 +9916,7 @@
  "greatsalterns": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.809385,
   "lon": -1.046606,
   "long": "Great Salterns parkrun",
@@ -10799,15 +10799,14 @@
  },
  "hastings": {
   "built_by": "v0.10.0",
-  "distance_m": null,
-  "last_tried": "2026-12-03",
+  "distance_m": 4706,
+  "last_tried": "2026-12-19",
   "lat": 50.850291,
   "lon": 0.539739,
   "long": "Hastings parkrun",
-  "relation_m": null,
-  "source": null,
-  "status": "gap",
-  "trace_m": null
+  "relation_m": 4706,
+  "source": "osm_relation_offdist",
+  "status": "failed"
  },
  "hastingsforeshore": {
   "built_by": "v0.5.0",
@@ -10966,7 +10965,7 @@
  "hazlehead": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.141371,
   "lon": -2.175647,
   "long": "Hazlehead parkrun, Aberdeen",
@@ -13264,7 +13263,7 @@
  "kirkwall": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 58.982282,
   "lon": -2.948069,
   "long": "Kirkwall parkrun",
@@ -13899,7 +13898,7 @@
  "lancingbeachgreen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.820591,
   "lon": -0.323792,
   "long": "Lancing Beach Green parkrun",
@@ -14234,7 +14233,7 @@
  "leeonthesolent": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.801087,
   "lon": -1.20383,
   "long": "Lee-on-the-Solent parkrun",
@@ -14617,7 +14616,7 @@
  "littlehamptonprom": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.802284,
   "lon": -0.541939,
   "long": "Littlehampton Prom parkrun",
@@ -14959,7 +14958,7 @@
  "lostshoresurfresort": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 55.920006,
   "lon": -3.397714,
   "long": "Lost Shore Surf Resort parkrun",
@@ -16824,7 +16823,7 @@
  "montrose": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 56.726297,
   "lon": -2.455223,
   "long": "Montrose parkrun",
@@ -16884,7 +16883,7 @@
  "moorsvalley": {
   "built_by": "v0.10.0",
   "distance_m": 5469,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.85124,
   "lon": -1.849419,
   "long": "Moors Valley parkrun",
@@ -17435,7 +17434,7 @@
  "nairnlinks": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.589215,
   "lon": -3.871407,
   "long": "Nairn Links parkrun",
@@ -17648,15 +17647,14 @@
  },
  "netleyabbey": {
   "built_by": "v0.10.0",
-  "distance_m": null,
-  "last_tried": "2026-12-03",
+  "distance_m": 5715,
+  "last_tried": "2026-12-19",
   "lat": 50.865345,
   "lon": -1.334453,
   "long": "Netley Abbey parkrun",
-  "relation_m": null,
-  "source": null,
-  "status": "gap",
-  "trace_m": null
+  "relation_m": 1905,
+  "source": "osm_relation_x3_offdist",
+  "status": "failed"
  },
  "newark": {
   "built_by": "v0.10.0",
@@ -18009,7 +18007,7 @@
  "norfolkshowgroundtrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 52.651749,
   "lon": 1.169303,
   "long": "Norfolk Showground Trail parkrun",
@@ -19643,7 +19641,7 @@
  "peacehaven": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.794092,
   "lon": 0.012418,
   "long": "Peacehaven parkrun",
@@ -20676,7 +20674,7 @@
  "portsmouthlakeside": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.840654,
   "lon": -1.08157,
   "long": "Portsmouth Lakeside parkrun",
@@ -20772,7 +20770,7 @@
  "prestonpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.841557,
   "lon": -0.148616,
   "long": "Preston Park parkrun, Brighton",
@@ -21471,7 +21469,7 @@
  "rhodes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-19",
   "lat": -33.847462,
   "lon": 151.081803,
   "long": "Rhodes parkrun",
@@ -23498,7 +23496,7 @@
  "skinadin": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.259099,
   "lon": -5.941175,
   "long": "Skinadin parkrun",
@@ -23510,7 +23508,7 @@
  "skipton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-19",
   "lat": 53.961331,
   "lon": -2.030004,
   "long": "Skipton parkrun",
@@ -24418,7 +24416,7 @@
  "stonehaven": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 56.969993,
   "lon": -2.212502,
   "long": "Stonehaven parkrun",
@@ -25751,7 +25749,7 @@
  "thurso": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 58.589573,
   "lon": -3.521554,
   "long": "Thurso parkrun",
@@ -25977,7 +25975,7 @@
  "torvean": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.462669,
   "lon": -4.24886,
   "long": "Torvean parkrun",
@@ -26025,7 +26023,7 @@
  "toyen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-19",
   "lat": 59.919427,
   "lon": 10.77791,
   "long": "T\u00f8yen parkrun",
@@ -26652,7 +26650,7 @@
  "uryriverside": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 57.291953,
   "lon": -2.372062,
   "long": "Ury Riverside parkrun",
@@ -28879,7 +28877,7 @@
  "worthing": {
   "built_by": "v0.10.0",
   "distance_m": 7587,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": 50.810312,
   "lon": -0.3645,
   "long": "Worthing parkrun",
