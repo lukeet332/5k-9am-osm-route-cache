@@ -1229,7 +1229,7 @@
  "balyangsanctuary": {
   "built_by": "v0.10.0",
   "distance_m": 5806,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.166457,
   "lon": 144.331179,
   "long": "Balyang Sanctuary parkrun",
@@ -1265,7 +1265,7 @@
  "bannockburnbush": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.063066,
   "lon": 144.142907,
   "long": "Bannockburn Bush parkrun",
@@ -1860,7 +1860,7 @@
  "bellsparade": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.228831,
   "lon": 146.401326,
   "long": "Bells Parade parkrun",
@@ -1896,7 +1896,7 @@
  "belvedere": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.105426,
   "lon": 145.155851,
   "long": "Belvedere parkrun",
@@ -2028,7 +2028,7 @@
  "berwicksprings": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.062069,
   "lon": 145.322932,
   "long": "Berwick Springs parkrun",
@@ -2040,7 +2040,7 @@
  "berwickwaters": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.078218,
   "lon": 145.342965,
   "long": "Berwick Waters parkrun",
@@ -3620,7 +3620,7 @@
  "burnie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.049194,
   "lon": 145.905,
   "long": "Burnie parkrun",
@@ -4212,7 +4212,7 @@
  "cascadesonclydewetlands": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.100383,
   "lon": 145.325835,
   "long": "Cascades on Clyde Wetlands parkrun",
@@ -4678,7 +4678,7 @@
  "chelseabicentennial": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.049247,
   "lon": 145.12656,
   "long": "Chelsea Bicentennial parkrun",
@@ -4918,7 +4918,7 @@
  "churchill": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.312871,
   "lon": 146.422465,
   "long": "Churchill parkrun",
@@ -6672,7 +6672,7 @@
  "devonport": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.162847,
   "lon": 146.356321,
   "long": "Devonport parkrun",
@@ -7418,7 +7418,7 @@
  "easterngardens": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.147322,
   "lon": 144.378578,
   "long": "Eastern Gardens parkrun",
@@ -8850,7 +8850,7 @@
  "frankstonnatureconservationres": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.17212,
   "lon": 145.12985,
   "long": "Frankston Nature Conservation Reserve parkrun",
@@ -9317,7 +9317,7 @@
  "georgetown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.109186,
   "lon": 146.821208,
   "long": "George Town parkrun",
@@ -9821,7 +9821,7 @@
  "grandridgerailtrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.400561,
   "lon": 146.16502,
   "long": "Grand Ridge Rail Trail parkrun, Mirboo North",
@@ -9928,7 +9928,7 @@
  "greatsouthernrailtrailkorumburra": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.432179,
   "lon": 145.825156,
   "long": "Great Southern Rail Trail parkrun, Korumburra",
@@ -11445,7 +11445,7 @@
  "hoblersbridgereserve": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.436491,
   "lon": 147.170722,
   "long": "Hoblers Bridge Reserve parkrun",
@@ -12073,7 +12073,7 @@
  "invereskprecinct": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.425512,
   "lon": 147.14088,
   "long": "Inveresk Precinct parkrun",
@@ -12085,7 +12085,7 @@
  "inverloch": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.639515,
   "lon": 145.719625,
   "long": "Inverloch parkrun",
@@ -12754,7 +12754,7 @@
  "katereed": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.47567,
   "lon": 147.138035,
   "long": "Kate Reed parkrun",
@@ -13430,7 +13430,7 @@
  "koonwarra": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.547585,
   "lon": 145.947772,
   "long": "Koonwarra parkrun",
@@ -13730,7 +13730,7 @@
  "lakecolac": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.332222,
   "lon": 143.589186,
   "long": "Lake Colac parkrun",
@@ -15896,7 +15896,7 @@
  "marriottwaters": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.072157,
   "lon": 145.249088,
   "long": "Marriott Waters parkrun",
@@ -17683,7 +17683,7 @@
  "newborough": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.178663,
   "lon": 146.270714,
   "long": "Newborough parkrun",
@@ -18465,7 +18465,7 @@
  "oceangrove": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.267313,
   "lon": 144.512783,
   "long": "Ocean Grove parkrun",
@@ -18489,7 +18489,7 @@
  "oconnorsbeach": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.338567,
   "lon": 148.274083,
   "long": "O\u2019Connors Beach parkrun",
@@ -19195,7 +19195,7 @@
  "pakenham": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.06462,
   "lon": 145.463839,
   "long": "Pakenham parkrun",
@@ -19976,7 +19976,7 @@
  "phillipisland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.498822,
   "lon": 145.340674,
   "long": "Phillip Island parkrun",
@@ -20518,7 +20518,7 @@
  "portarlington": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.113934,
   "lon": 144.654211,
   "long": "Portarlington parkrun",
@@ -20566,7 +20566,7 @@
  "portfairy": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.389932,
   "lon": 142.229977,
   "long": "Port Fairy parkrun",
@@ -20602,7 +20602,7 @@
  "portland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.354785,
   "lon": 141.60446,
   "long": "Portland parkrun",
@@ -20686,7 +20686,7 @@
  "portsorell": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.151526,
   "lon": 146.541641,
   "long": "Port Sorell parkrun",
@@ -21153,7 +21153,7 @@
  "railton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.347581,
   "lon": 146.424482,
   "long": "Railton parkrun",
@@ -21274,7 +21274,7 @@
  "redhillrailtrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.380498,
   "lon": 145.026784,
   "long": "Red Hill Rail Trail parkrun",
@@ -21915,7 +21915,7 @@
  "rokebycrossoverrailtrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.068113,
   "lon": 145.931515,
   "long": "Rokeby Crossover Rail Trail parkrun",
@@ -22477,7 +22477,7 @@
  "sale": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.114103,
   "lon": 147.078273,
   "long": "Sale parkrun",
@@ -25785,7 +25785,7 @@
  "timboon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.483074,
   "lon": 142.977527,
   "long": "Timboon parkrun",
@@ -25939,7 +25939,7 @@
  "torquay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.327281,
   "lon": 144.326903,
   "long": "Torquay parkrun",
@@ -26071,7 +26071,7 @@
  "traralgon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.189632,
   "lon": 146.53648,
   "long": "Traralgon parkrun",
@@ -26083,7 +26083,7 @@
  "trebeckreserve": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.233939,
   "lon": 143.988093,
   "long": "Trebeck Reserve parkrun",
@@ -27381,7 +27381,7 @@
  "warragul": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.151043,
   "lon": 145.932929,
   "long": "Warragul parkrun",
@@ -27441,7 +27441,7 @@
  "warrnambool": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.392862,
   "lon": 142.47937,
   "long": "Warrnambool parkrun",
@@ -27872,7 +27872,7 @@
  "westburytowncommon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.528688,
   "lon": 146.825856,
   "long": "Westbury Town Common parkrun",
@@ -28205,7 +28205,7 @@
  "whitemarkwharf": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -40.121659,
   "lon": 148.013824,
   "long": "Whitemark Wharf parkrun",
@@ -28386,7 +28386,7 @@
  "wilsonbotanic": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -38.026521,
   "lon": 145.339808,
   "long": "Wilson Botanic parkrun",
@@ -28481,7 +28481,7 @@
  "windsorprecinct": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -41.403535,
   "lon": 147.095454,
   "long": "Windsor Precinct parkrun",
@@ -28961,7 +28961,7 @@
  "wynyardforeshore": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-19",
   "lat": -40.98771,
   "lon": 145.738245,
   "long": "Wynyard Foreshore parkrun",
