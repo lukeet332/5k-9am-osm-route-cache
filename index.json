@@ -712,7 +712,7 @@
  "arrowrest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.776373,
   "lon": 27.828162,
   "long": "Arrow Rest parkrun",
@@ -820,7 +820,7 @@
  "asidlaleadventure": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.008602,
   "lon": 28.068379,
   "long": "Asidlale Adventure parkrun",
@@ -868,7 +868,7 @@
  "atholl": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.128736,
   "lon": 28.065948,
   "long": "Atholl parkrun",
@@ -1289,7 +1289,7 @@
  "bapsfonteinhotel": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.004296,
   "lon": 28.425336,
   "long": "Bapsfontein Hotel parkrun",
@@ -1373,7 +1373,7 @@
  "barnstaple": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.072561,
   "lon": -4.053612,
   "long": "Barnstaple parkrun",
@@ -1729,7 +1729,7 @@
  "bedgeburypinetum": {
   "built_by": "v0.10.0",
   "distance_m": 3954,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.071871,
   "lon": 0.450168,
   "long": "Bedgebury Pinetum parkrun",
@@ -2185,7 +2185,7 @@
  "bideford": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.024075,
   "lon": -4.204316,
   "long": "Bideford parkrun",
@@ -2917,7 +2917,7 @@
  "brauhausafrika": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.802846,
   "lon": 27.244251,
   "long": "Brauhaus Afrika parkrun",
@@ -3264,7 +3264,7 @@
  "bronberrik": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.853883,
   "lon": 28.171663,
   "long": "Bronberrik parkrun",
@@ -3276,7 +3276,7 @@
  "bronkhorstspruit": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.859367,
   "lon": 28.699269,
   "long": "Bronkhorstspruit parkrun",
@@ -3382,7 +3382,7 @@
  "bryanston": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.060239,
   "lon": 28.04727,
   "long": "Bryanston parkrun",
@@ -5015,7 +5015,7 @@
  "clair": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.004322,
   "lon": -0.100143,
   "long": "Clair parkrun",
@@ -6562,7 +6562,7 @@
  "delta": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.125349,
   "lon": 28.009354,
   "long": "Delta parkrun",
@@ -7490,7 +7490,7 @@
  "eastpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 52.579042,
   "lon": -2.101975,
   "long": "East Park parkrun",
@@ -7622,7 +7622,7 @@
  "edenvale": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.139608,
   "lon": 28.14039,
   "long": "Edenvale parkrun",
@@ -8018,7 +8018,7 @@
  "ernestullmann": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.078938,
   "lon": 28.073178,
   "long": "Ernest Ullmann parkrun",
@@ -8634,7 +8634,7 @@
  "folkestone": {
   "built_by": "v0.10.0",
   "distance_m": 6015,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.075729,
   "lon": 1.172753,
   "long": "Folkestone parkrun",
@@ -9101,7 +9101,7 @@
  "gangerfarm": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.009374,
   "lon": -1.464821,
   "long": "Ganger Farm parkrun",
@@ -9592,7 +9592,7 @@
  "goldenharvest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.069116,
   "lon": 27.95355,
   "long": "Golden Harvest parkrun",
@@ -9761,7 +9761,7 @@
  "gracepoint": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.002734,
   "lon": 28.033908,
   "long": "Gracepoint parkrun",
@@ -10048,7 +10048,7 @@
  "greenstonehill": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.120288,
   "lon": 28.146204,
   "long": "Greenstone Hill parkrun",
@@ -10930,7 +10930,7 @@
  "hazeldeanfarm": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.773305,
   "lon": 28.400571,
   "long": "Hazeldean Farm parkrun",
@@ -11723,7 +11723,7 @@
  "horsham": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.066504,
   "lon": -0.327885,
   "long": "Horsham parkrun",
@@ -11942,7 +11942,7 @@
  "ifieldmillpond": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.107508,
   "lon": -0.218863,
   "long": "Ifield Mill Pond parkrun",
@@ -13148,7 +13148,7 @@
  "kingsburywater": {
   "built_by": "v0.10.0",
   "distance_m": 5762,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 52.561983,
   "lon": -1.698718,
   "long": "Kingsbury Water parkrun",
@@ -13455,7 +13455,7 @@
  "koster": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.872646,
   "lon": 26.893939,
   "long": "Koster parkrun",
@@ -13958,7 +13958,7 @@
  "lanseria": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.914367,
   "lon": 27.905529,
   "long": "Lanseria parkrun",
@@ -14138,7 +14138,7 @@
  "laudium": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.791852,
   "lon": 28.095651,
   "long": "Laudium parkrun",
@@ -14862,7 +14862,7 @@
  "lonehill": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.014461,
   "lon": 28.027883,
   "long": "Lonehill parkrun",
@@ -14910,7 +14910,7 @@
  "longrunmeadow": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.018755,
   "lon": -3.114989,
   "long": "Longrun Meadow parkrun",
@@ -15669,7 +15669,7 @@
  "mapulesindaneschool": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.867359,
   "lon": 29.114952,
   "long": "Mapule Sindane School parkrun",
@@ -16392,7 +16392,7 @@
  "midstream": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.919924,
   "lon": 28.205604,
   "long": "Midstream parkrun",
@@ -17973,7 +17973,7 @@
  "noordwyk": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.955941,
   "lon": 28.117123,
   "long": "Noordwyk parkrun",
@@ -20869,7 +20869,7 @@
  "provoriverdeltagateway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": 40.239851,
   "lon": -111.712141,
   "long": "Provo River Delta Gateway parkrun",
@@ -21324,7 +21324,7 @@
  "redstar": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.075092,
   "lon": 28.755141,
   "long": "Red Star parkrun",
@@ -22276,7 +22276,7 @@
  "ruimsig": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.07309,
   "lon": 27.866056,
   "long": "Ruimsig parkrun",
@@ -22515,7 +22515,7 @@
  "salisbury": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.061528,
   "lon": -1.789858,
   "long": "Salisbury parkrun",
@@ -22923,7 +22923,7 @@
  "serengetiestate": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.045339,
   "lon": 28.290937,
   "long": "Serengeti Estate parkrun",
@@ -24250,7 +24250,7 @@
  "sterkfontein": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.068688,
   "lon": 27.768987,
   "long": "Sterkfontein parkrun",
@@ -24814,7 +24814,7 @@
  "suttonpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 52.558716,
   "lon": -1.844552,
   "long": "Sutton Park parkrun",
@@ -25558,7 +25558,7 @@
  "thereeds": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.908412,
   "lon": 28.146845,
   "long": "The Reeds parkrun",
@@ -25775,7 +25775,7 @@
  "tilgate": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-04",
+  "last_tried": "2026-12-20",
   "lat": 51.097,
   "lon": -0.175623,
   "long": "Tilgate parkrun",
@@ -26736,7 +26736,7 @@
  "valhalla": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.807496,
   "lon": 28.148419,
   "long": "Valhalla parkrun",
@@ -28458,15 +28458,15 @@
  },
  "winchester": {
   "built_by": "v0.10.0",
-  "distance_m": 4762,
-  "last_tried": "2026-12-04",
+  "distance_m": 4758,
+  "last_tried": "2026-12-20",
   "lat": 51.069286,
   "lon": -1.310849,
   "long": "Winchester parkrun",
   "source": "osm_9am_trace_offdist",
   "status": "failed",
   "trace_date": "2017-02-18",
-  "trace_m": 4762
+  "trace_m": 4758
  },
  "windhoek": {
   "built_by": "v0.10.0",
@@ -28735,7 +28735,7 @@
  "woodlands": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.063356,
   "lon": 28.088179,
   "long": "Woodlands parkrun",
@@ -29192,7 +29192,7 @@
  "yorktimbers": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -25.107011,
   "lon": 30.745764,
   "long": "York Timbers parkrun",
@@ -29515,7 +29515,7 @@
  "zuurfontein": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-03",
+  "last_tried": "2026-12-20",
   "lat": -26.103947,
   "lon": 28.217276,
   "long": "Zuurfontein parkrun",
