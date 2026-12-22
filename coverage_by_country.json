@@ -1,11 +1,11 @@
 {
- "world_total": 2437,
+ "world_total": 2439,
  "world_mapped": 168,
  "countries": [
   {
    "code": 97,
    "name": "United Kingdom",
-   "total": 909,
+   "total": 910,
    "mapped": 143
   },
   {
@@ -23,7 +23,7 @@
   {
    "code": 42,
    "name": "Ireland",
-   "total": 116,
+   "total": 115,
    "mapped": 1
   },
   {
@@ -47,7 +47,7 @@
   {
    "code": 65,
    "name": "New Zealand",
-   "total": 82,
+   "total": 83,
    "mapped": 1
   },
   {
@@ -81,14 +81,14 @@
    "mapped": 1
   },
   {
-   "code": 23,
-   "name": "Denmark",
-   "total": 14,
+   "code": 67,
+   "name": "Norway",
+   "total": 15,
    "mapped": 0
   },
   {
-   "code": 67,
-   "name": "Norway",
+   "code": 23,
+   "name": "Denmark",
    "total": 14,
    "mapped": 0
   },

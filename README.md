@@ -94,25 +94,25 @@ the initial cache build, then dial back to weekly), committing each route straig
 ## Coverage by country
 
 <!-- COVERAGE-BY-COUNTRY:START -->
-_Worldwide: 168/2437 parkruns mapped across 20 countries (UK first; other countries fill in as the global rollout sweeps them)._
+_Worldwide: 168/2439 parkruns mapped across 20 countries (UK first; other countries fill in as the global rollout sweeps them)._
 
 | Country | Mapped / Total |
 |---|---|
-| United Kingdom | 143/909 |
+| United Kingdom | 143/910 |
 | Australia | 2/551 |
 | South Africa | 6/233 |
-| Ireland | 1/116 |
+| Ireland | 1/115 |
 | Poland | 7/110 |
 | United States | 0/104 |
 | Germany | 3/84 |
-| New Zealand | 1/82 |
+| New Zealand | 1/83 |
 | Canada | 0/69 |
 | Japan | 0/55 |
 | Netherlands | 3/32 |
 | Italy | 1/17 |
 | Sweden | 1/16 |
+| Norway | 0/15 |
 | Denmark | 0/14 |
-| Norway | 0/14 |
 | Finland | 0/10 |
 | Austria | 0/7 |
 | Singapore | 0/6 |
