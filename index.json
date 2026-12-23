@@ -628,14 +628,15 @@
  },
  "araharakeke": {
   "built_by": "v0.10.0",
-  "distance_m": 4173,
-  "last_tried": "2026-12-09",
+  "distance_m": null,
+  "last_tried": "2026-12-23",
   "lat": -41.075446,
   "lon": 174.874347,
   "long": "Ara Harakeke parkrun",
-  "relation_m": 2087,
-  "source": "osm_relation_x2_offdist",
-  "status": "failed"
+  "relation_m": null,
+  "source": null,
+  "status": "gap",
+  "trace_m": null
  },
  "ararat": {
   "built_by": "v0.10.0",
@@ -761,7 +762,7 @@
  "ashburtondomain": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -43.894839,
   "lon": 171.751749,
   "long": "Ashburton Domain parkrun",
@@ -2462,7 +2463,7 @@
  "blenheim": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -41.511842,
   "lon": 173.95879,
   "long": "Blenheim parkrun",
@@ -3181,7 +3182,7 @@
  "broadpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -43.483997,
   "lon": 172.722052,
   "long": "Broad Park parkrun",
@@ -3996,7 +3997,7 @@
  "cantonlowerrougetrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.285578,
   "lon": -83.485271,
   "long": "Canton Lower Rouge Trail parkrun",
@@ -4008,7 +4009,7 @@
  "canyonrimtrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.598602,
   "lon": -114.454267,
   "long": "Canyon Rim Trail parkrun",
@@ -4188,7 +4189,7 @@
  "carolinebay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -44.391483,
   "lon": 171.248407,
   "long": "Caroline Bay parkrun",
@@ -4308,7 +4309,7 @@
  "castletown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": 53.348946,
   "lon": -6.528707,
   "long": "Castletown parkrun",
@@ -5843,7 +5844,7 @@
  "cornerstonelakes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 41.930491,
   "lon": -88.248271,
   "long": "Cornerstone Lakes parkrun",
@@ -6201,7 +6202,7 @@
  "cutlerpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.294685,
   "lon": -71.213684,
   "long": "Cutler Park parkrun",
@@ -6357,7 +6358,7 @@
  "danehypark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.389507,
   "lon": -71.137528,
   "long": "Danehy Park parkrun",
@@ -8273,7 +8274,7 @@
  "farmpond": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.280745,
   "lon": -71.43109,
   "long": "Farm Pond parkrun",
@@ -8537,7 +8538,7 @@
  "flaxmere": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -39.62549,
   "lon": 176.789073,
   "long": "Flaxmere parkrun",
@@ -8802,7 +8803,7 @@
  "foster": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -43.608599,
   "lon": 172.385129,
   "long": "Foster parkrun",
@@ -10095,7 +10096,7 @@
  "greytownwoodsidetrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -41.067449,
   "lon": 175.403236,
   "long": "Greytown Woodside Trail parkrun",
@@ -10258,7 +10259,7 @@
  "gumsloop": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -41.276263,
   "lon": 174.971074,
   "long": "Gums Loop parkrun",
@@ -10391,7 +10392,7 @@
  "hagley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -43.528594,
   "lon": 172.62282,
   "long": "Hagley parkrun",
@@ -10451,7 +10452,7 @@
  "halswellquarry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -43.599389,
   "lon": 172.579997,
   "long": "Halswell Quarry parkrun",
@@ -10571,7 +10572,7 @@
  "hanmerforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -42.526529,
   "lon": 172.833177,
   "long": "Hanmer Forest parkrun",
@@ -11074,7 +11075,7 @@
  "henleylake": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -40.951913,
   "lon": 175.677348,
   "long": "Henley Lake parkrun",
@@ -12130,10 +12131,22 @@
   "source": "osm_relation_offdist",
   "status": "failed"
  },
+ "islandreserve": {
+  "built_by": "v0.10.0",
+  "distance_m": null,
+  "last_tried": "2026-12-23",
+  "lat": -38.190339,
+  "lon": 175.203271,
+  "long": "Island Reserve parkrun",
+  "relation_m": null,
+  "source": null,
+  "status": "gap",
+  "trace_m": null
+ },
  "itccommunitysports": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.437305,
   "lon": -83.549324,
   "long": "ITC Community Sports parkrun",
@@ -12205,7 +12218,7 @@
  "jamaicapond": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.320216,
   "lon": -71.118049,
   "long": "Jamaica Pond parkrun",
@@ -12672,7 +12685,7 @@
  "kapiticoast": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -40.877245,
   "lon": 175.019587,
   "long": "Kapiti Coast parkrun",
@@ -12684,7 +12697,7 @@
  "karamustream": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -39.668695,
   "lon": 176.874319,
   "long": "Karamu Stream parkrun",
@@ -14425,7 +14438,7 @@
  "lillie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.223759,
   "lon": -83.697915,
   "long": "Lillie parkrun, Ann Arbor",
@@ -14680,7 +14693,7 @@
  "livonia": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.429645,
   "lon": -83.395811,
   "long": "Livonia parkrun",
@@ -14948,7 +14961,7 @@
  "lostlagoon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -41.743882,
   "lon": 171.596129,
   "long": "Lost Lagoon parkrun",
@@ -15068,7 +15081,7 @@
  "lowerhutt": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -41.210738,
   "lon": 174.899498,
   "long": "Lower Hutt parkrun",
@@ -15538,7 +15551,7 @@
  "mandeville": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -43.387793,
   "lon": 172.533266,
   "long": "Mandeville parkrun",
@@ -17017,7 +17030,7 @@
  "motuekabeachreserve": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -41.136117,
   "lon": 173.022733,
   "long": "Motueka Beach Reserve parkrun",
@@ -17603,7 +17616,7 @@
  "nealepark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -41.262522,
   "lon": 173.294553,
   "long": "Neale Park parkrun",
@@ -18960,7 +18973,7 @@
  "orouariverwalkway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -40.234658,
   "lon": 175.582634,
   "long": "\u014croua River Walkway parkrun",
@@ -19018,7 +19031,7 @@
  "otakiriver": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -40.771022,
   "lon": 175.148119,
   "long": "\u014ctaki River parkrun",
@@ -19270,7 +19283,7 @@
  "palmerstonnorth": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -40.372724,
   "lon": 175.622671,
   "long": "Palmerston North parkrun",
@@ -19692,7 +19705,7 @@
  "pegasus": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -43.310381,
   "lon": 172.695338,
   "long": "Pegasus parkrun",
@@ -21642,7 +21655,7 @@
  "riverlution": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -43.521325,
   "lon": 172.659856,
   "long": "Riverlution parkrun",
@@ -22348,7 +22361,7 @@
  "russellpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -39.992327,
   "lon": 176.558012,
   "long": "Russell Park parkrun",
@@ -22709,7 +22722,7 @@
  "scarborough": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -43.57302,
   "lon": 172.769775,
   "long": "Scarborough parkrun",
@@ -23990,7 +24003,7 @@
  "springrock": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 41.805853,
   "lon": -87.907605,
   "long": "Spring Rock parkrun",
@@ -24455,7 +24468,7 @@
  "stonybrookschool": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-08",
+  "last_tried": "2026-12-23",
   "lat": 42.607161,
   "lon": -71.456526,
   "long": "Stony Brook School parkrun",
@@ -26146,7 +26159,7 @@
  "trenthammemorial": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -41.13057,
   "lon": 175.031273,
   "long": "Trentham Memorial parkrun",
@@ -27146,7 +27159,7 @@
  "waitangi": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -41.291725,
   "lon": 174.785758,
   "long": "Waitangi parkrun",
@@ -27301,7 +27314,7 @@
  "wanaka": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -44.699987,
   "lon": 169.116607,
   "long": "Wanaka parkrun",
@@ -27541,7 +27554,7 @@
  "wasserwerkoberwerth": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": 50.331106,
   "lon": 7.588044,
   "long": "Wasserwerk Oberwerth parkrun",
@@ -28093,7 +28106,7 @@
  "whanganuiriverbank": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-09",
+  "last_tried": "2026-12-23",
   "lat": -39.946268,
   "lon": 175.041195,
   "long": "Whanganui Riverbank parkrun",
