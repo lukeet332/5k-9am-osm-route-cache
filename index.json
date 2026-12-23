@@ -1109,7 +1109,7 @@
  "balclutha": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -46.238883,
   "lon": 169.731177,
   "long": "Balclutha parkrun",
@@ -1626,7 +1626,7 @@
  "beatrixpark": {
   "built_by": "v0.10.0",
   "distance_m": 5735,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 52.376801,
   "lon": 5.199276,
   "long": "Beatrixpark parkrun",
@@ -2209,7 +2209,7 @@
  "billdalsparken": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 57.582383,
   "lon": 11.943555,
   "long": "Billdalsparken parkrun",
@@ -2702,7 +2702,7 @@
  "boulognerskogen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 60.672424,
   "lon": 17.119386,
   "long": "Boulognerskogen parkrun",
@@ -3322,7 +3322,7 @@
  "broparken": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 63.826124,
   "lon": 20.249958,
   "long": "Broparken parkrun",
@@ -3466,7 +3466,7 @@
  "bulltofta": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 55.597979,
   "lon": 13.065903,
   "long": "Bulltofta parkrun",
@@ -5158,7 +5158,7 @@
  "clermontwaterfront": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 28.570116,
   "lon": -81.779228,
   "long": "Clermont Waterfront parkrun",
@@ -6249,7 +6249,7 @@
  "cypresscreekparkattimberlane": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 30.043643,
   "lon": -95.402889,
   "long": "Cypress Creek Park at Timberlane parkrun",
@@ -6586,7 +6586,7 @@
  "depotpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 29.643726,
   "lon": -82.321475,
   "long": "Depot Park parkrun",
@@ -6804,7 +6804,7 @@
  "djakneberget": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 59.61135,
   "lon": 16.533659,
   "long": "Dj\u00e4kneberget parkrun",
@@ -7164,7 +7164,7 @@
  "dunedin": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -45.857088,
   "lon": 170.519225,
   "long": "Dunedin parkrun",
@@ -7478,7 +7478,7 @@
  "eastotagohighschool": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -45.479897,
   "lon": 170.720595,
   "long": "East Otago High School parkrun",
@@ -7586,7 +7586,7 @@
  "edaustinregional": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 30.366599,
   "lon": -81.508085,
   "long": "Ed Austin Regional parkrun",
@@ -10155,7 +10155,7 @@
  "groenester": {
   "built_by": "v0.10.0",
   "distance_m": 5203,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 53.214822,
   "lon": 5.873083,
   "long": "Groene Ster parkrun",
@@ -10439,7 +10439,7 @@
  "halsematrailhead": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 30.33788,
   "lon": -81.87031,
   "long": "Halsema Trailhead parkrun",
@@ -10499,7 +10499,7 @@
  "hamiltonpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -46.095775,
   "lon": 168.958159,
   "long": "Hamilton Park parkrun, Gore",
@@ -11832,7 +11832,7 @@
  "huddinge": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 59.248612,
   "lon": 17.950678,
   "long": "Huddinge parkrun",
@@ -12050,7 +12050,7 @@
  "invercargill": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -46.404097,
   "lon": 168.356606,
   "long": "Invercargill parkrun",
@@ -12181,7 +12181,7 @@
  "jagersplas": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 52.463247,
   "lon": 4.832685,
   "long": "Jagersplas parkrun",
@@ -12290,7 +12290,7 @@
  "jenkinspark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 29.776255,
   "lon": -94.937769,
   "long": "Jenkins Park parkrun",
@@ -12493,7 +12493,7 @@
  "judarskogen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 59.341533,
   "lon": 17.906337,
   "long": "Judarskogen parkrun",
@@ -12564,7 +12564,7 @@
  "kalgarden": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 60.61662,
   "lon": 15.618091,
   "long": "K\u00e5lg\u00e5rden parkrun",
@@ -13696,7 +13696,7 @@
  "lake2laketrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -45.442115,
   "lon": 167.688869,
   "long": "Lake2Lake Trail parkrun",
@@ -14437,7 +14437,7 @@
  "lillsjon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 59.492103,
   "lon": 17.71812,
   "long": "Lillsj\u00f6n parkrun",
@@ -15032,7 +15032,7 @@
  "louistrichardt": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -23.042459,
   "lon": 29.916763,
   "long": "Louis Trichardt parkrun",
@@ -15502,7 +15502,7 @@
  "malmoribersborg": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 55.60278,
   "lon": 12.96944,
   "long": "Malm\u00f6 Ribersborg parkrun",
@@ -16731,7 +16731,7 @@
  "mogol": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -23.686683,
   "lon": 27.693497,
   "long": "Mogol parkrun",
@@ -18432,7 +18432,7 @@
  "oamarupublicgardens": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -45.098254,
   "lon": 170.959005,
   "long": "\u014camaru Public Gardens parkrun",
@@ -18770,7 +18770,7 @@
  "oosterhout": {
   "built_by": "v0.10.0",
   "distance_m": 5677,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 52.622985,
   "lon": 4.754383,
   "long": "Oosterhout parkrun",
@@ -18888,7 +18888,7 @@
  "orebro": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 59.278841,
   "lon": 15.260544,
   "long": "\u00d6rebro parkrun",
@@ -19006,7 +19006,7 @@
  "otagocentralrailtrailalexandra": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -45.236725,
   "lon": 169.384943,
   "long": "Otago Central Rail Trail parkrun, Alexandra",
@@ -21229,7 +21229,7 @@
  "recplexnorth": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 30.546055,
   "lon": -87.212516,
   "long": "Rec Plex North parkrun",
@@ -21472,7 +21472,7 @@
  "rhodes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-23",
   "lat": -33.847462,
   "lon": 151.081803,
   "long": "Rhodes parkrun",
@@ -22745,7 +22745,7 @@
  "schoterbos": {
   "built_by": "v0.10.0",
   "distance_m": 5271,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 52.411781,
   "lon": 4.644821,
   "long": "Schoterbos parkrun",
@@ -23463,7 +23463,7 @@
  "skatas": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 57.703536,
   "lon": 12.037793,
   "long": "Skat\u00e5s parkrun",
@@ -23511,7 +23511,7 @@
  "skipton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-23",
   "lat": 53.961331,
   "lon": -2.030004,
   "long": "Skipton parkrun",
@@ -23906,7 +23906,7 @@
  "spindletree": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 30.174472,
   "lon": -95.584524,
   "long": "Spindle Tree parkrun",
@@ -24036,7 +24036,7 @@
  "stadspark": {
   "built_by": "v0.10.0",
   "distance_m": 5697,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 53.203176,
   "lon": 6.540406,
   "long": "Stadspark parkrun, Groningen",
@@ -24839,7 +24839,7 @@
  "swakopmund": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -22.666375,
   "lon": 14.528015,
   "long": "Swakopmund parkrun",
@@ -25319,7 +25319,7 @@
  "terryhershey": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 29.771321,
   "lon": -95.620501,
   "long": "Terry Hershey parkrun",
@@ -26026,7 +26026,7 @@
  "toyen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-23",
   "lat": 59.919427,
   "lon": 10.77791,
   "long": "T\u00f8yen parkrun",
@@ -26579,7 +26579,7 @@
  "uppsala": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 59.853455,
   "lon": 17.642296,
   "long": "Uppsala parkrun",
@@ -26760,14 +26760,15 @@
  },
  "vallaskogen": {
   "built_by": "v0.10.0",
-  "distance_m": 4453,
-  "last_tried": "2026-12-06",
+  "distance_m": null,
+  "last_tried": "2026-12-23",
   "lat": 58.405255,
   "lon": 15.591793,
   "long": "Vallaskogen parkrun",
-  "relation_m": 4453,
-  "source": "osm_relation_offdist",
-  "status": "failed"
+  "relation_m": null,
+  "source": null,
+  "status": "gap",
+  "trace_m": null
  },
  "valley": {
   "built_by": "v0.10.0",
@@ -26820,7 +26821,7 @@
  "vaxjosjon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 56.872797,
   "lon": 14.814979,
   "long": "V\u00e4xj\u00f6sj\u00f6n parkrun",
@@ -27288,7 +27289,7 @@
  "walvisbay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -22.977195,
   "lon": 14.481783,
   "long": "Walvis Bay parkrun",
@@ -27672,7 +27673,7 @@
  "weedonislandpreserve": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 27.84707,
   "lon": -82.608119,
   "long": "Weedon Island Preserve parkrun",
@@ -27912,7 +27913,7 @@
  "westendcommunity": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 29.65874,
   "lon": -82.478293,
   "long": "West End Community parkrun",
@@ -28056,7 +28057,7 @@
  "wezenlanden": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 52.508571,
   "lon": 6.106907,
   "long": "Wezenlanden parkrun",
@@ -28473,7 +28474,7 @@
  "windhoek": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": -22.618415,
   "lon": 17.074891,
   "long": "Windhoek parkrun",
@@ -29493,7 +29494,7 @@
  "zuiderparkhoogeveen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-06",
+  "last_tried": "2026-12-23",
   "lat": 52.711018,
   "lon": 6.483571,
   "long": "Zuiderpark parkrun, Hoogeveen",
