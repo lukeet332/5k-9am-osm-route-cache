@@ -206,7 +206,7 @@
  "albert": {
   "built_by": "v0.10.0",
   "distance_m": 5682,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.564972,
   "lon": -1.231788,
   "long": "Albert parkrun, Middlesbrough",
@@ -1813,7 +1813,7 @@
  "belfastvictoria": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.608785,
   "lon": -5.881573,
   "long": "Belfast Victoria parkrun",
@@ -1921,7 +1921,7 @@
  "belvoirforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.552815,
   "lon": -5.936382,
   "long": "Belvoir Forest parkrun",
@@ -4654,7 +4654,7 @@
  "chelm": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 51.131381,
   "lon": 23.48152,
   "long": "parkrun Che\u0142m",
@@ -4895,7 +4895,7 @@
  "chrzanow": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.129465,
   "lon": 19.358722,
   "long": "parkrun Chrzan\u00f3w",
@@ -5498,7 +5498,7 @@
  "colinglen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.570723,
   "lon": -6.020504,
   "long": "Colin Glen parkrun",
@@ -5558,7 +5558,7 @@
  "comber": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.549593,
   "lon": -5.740415,
   "long": "Comber parkrun",
@@ -7189,7 +7189,7 @@
  "dungannonpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.489432,
   "lon": -6.755359,
   "long": "Dungannon Park parkrun",
@@ -8236,7 +8236,7 @@
  "falls": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.586363,
   "lon": -5.978879,
   "long": "Falls parkrun, Belfast",
@@ -8526,7 +8526,7 @@
  "flattslane": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.543872,
   "lon": -1.151741,
   "long": "Flatts Lane parkrun",
@@ -9270,7 +9270,7 @@
  "geoparkkamiennytrakt": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.412032,
   "lon": 16.451458,
   "long": "parkrun Geopark Kamienny Trakt",
@@ -11339,7 +11339,7 @@
  "hillsboroughforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.461336,
   "lon": -6.076662,
   "long": "Hillsborough Forest parkrun",
@@ -12804,7 +12804,7 @@
  "katowice": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.244676,
   "lon": 19.00202,
   "long": "parkrun Katowice",
@@ -12852,7 +12852,7 @@
  "kedzierzynkozle": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.330054,
   "lon": 18.145286,
   "long": "parkrun K\u0119dzierzyn-Ko\u017ale",
@@ -12960,7 +12960,7 @@
  "keswick": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.603863,
   "lon": -3.129497,
   "long": "Keswick parkrun",
@@ -14032,7 +14032,7 @@
  "lasaniolowski": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.83462,
   "lon": 19.139758,
   "long": "parkrun Las Anio\u0142owski",
@@ -14080,7 +14080,7 @@
  "lasklasztorny": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 51.436519,
   "lon": 17.929227,
   "long": "parkrun Las Klasztorny",
@@ -15105,7 +15105,7 @@
  "lubin": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 51.380777,
   "lon": 16.200271,
   "long": "parkrun Lubin",
@@ -15178,7 +15178,7 @@
  "lurganpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.46303,
   "lon": -6.322774,
   "long": "Lurgan Park parkrun",
@@ -15924,7 +15924,7 @@
  "marshalldrive": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.574096,
   "lon": -0.947956,
   "long": "Marshall Drive parkrun, Brotton",
@@ -17378,7 +17378,7 @@
  "musacookstown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.615093,
   "lon": -6.735656,
   "long": "MUSA Cookstown parkrun",
@@ -18553,7 +18553,7 @@
  "ogrodsaski": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 51.249271,
   "lon": 22.5485,
   "long": "parkrun Ogr\u00f3d Saski, Lublin",
@@ -18747,7 +18747,7 @@
  "omagh": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.602837,
   "lon": -7.296222,
   "long": "Omagh parkrun",
@@ -18829,7 +18829,7 @@
  "opole": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.650123,
   "lon": 17.924448,
   "long": "parkrun Opole",
@@ -18865,7 +18865,7 @@
  "orangefield": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.588509,
   "lon": -5.884361,
   "long": "Orangefield parkrun",
@@ -18949,7 +18949,7 @@
  "ormeau": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.588374,
   "lon": -5.914786,
   "long": "Ormeau parkrun",
@@ -19187,7 +19187,7 @@
  "paisleypark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.604634,
   "lon": -5.972965,
   "long": "Paisley Park parkrun",
@@ -19379,7 +19379,7 @@
  "parkblekitny": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.738742,
   "lon": 16.648744,
   "long": "parkrun Park B\u0142\u0119kitny",
@@ -19487,7 +19487,7 @@
  "parkmiejskiolawa": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.933627,
   "lon": 17.294733,
   "long": "parkrun Park Miejski, O\u0142awa",
@@ -19537,7 +19537,7 @@
  "parknadnyski": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 51.149877,
   "lon": 15.001404,
   "long": "parkrun Park Nadnyski",
@@ -19597,7 +19597,7 @@
  "parkzdrojowykudowazdroj": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.443664,
   "lon": 16.239829,
   "long": "parkrun Park Zdrojowy, Kudowa-Zdr\u00f3j",
@@ -20328,7 +20328,7 @@
  "pomeroyforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.596257,
   "lon": -6.909834,
   "long": "Pomeroy Forest parkrun",
@@ -20678,7 +20678,7 @@
  "portrzecznysandomierz": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 50.655615,
   "lon": 21.733285,
   "long": "parkrun Port Rzeczny Sandomierz",
@@ -21254,7 +21254,7 @@
  "redcar": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.615225,
   "lon": -1.07902,
   "long": "Redcar parkrun",
@@ -21492,7 +21492,7 @@
   "relation_m": null,
   "source": null,
   "status": "gap",
-  "trace_m": 1026
+  "trace_m": 1017
  },
  "richardsbay": {
   "built_by": "v0.6.11",
@@ -24240,7 +24240,7 @@
  "stawymiejskie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 51.217256,
   "lon": 17.387216,
   "long": "parkrun Stawy Miejskie",
@@ -24288,7 +24288,7 @@
  "stewart": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.53809,
   "lon": -1.203561,
   "long": "Stewart parkrun, Middlesbrough",
@@ -24480,7 +24480,7 @@
  "stormont": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.598318,
   "lon": -5.837749,
   "long": "Stormont parkrun",
@@ -25404,7 +25404,7 @@
  "thecindertrack": {
   "built_by": "v0.10.0",
   "distance_m": 5662,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.4779,
   "lon": -0.620751,
   "long": "The Cinder Track parkrun, Whitby",
@@ -25416,7 +25416,7 @@
  "thedemesnes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.540052,
   "lon": -1.919779,
   "long": "The Demesnes parkrun",
@@ -27231,7 +27231,7 @@
  "wallace": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.516511,
   "lon": -6.036816,
   "long": "Wallace parkrun, Lisburn",
@@ -27650,7 +27650,7 @@
  "waterworks": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.619299,
   "lon": -5.942613,
   "long": "Waterworks parkrun, Belfast",
@@ -28130,7 +28130,7 @@
  "whinlatterforest": {
   "built_by": "v0.10.0",
   "distance_m": 4486,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.610017,
   "lon": -3.22446,
   "long": "Whinlatter Forest parkrun",
@@ -28175,7 +28175,7 @@
  "whitehaven": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.524733,
   "lon": -3.573636,
   "long": "Whitehaven parkrun",
@@ -28931,7 +28931,7 @@
  "wroclaw": {
   "built_by": "v0.10.0",
   "distance_m": 4197,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 51.10058,
   "lon": 17.120473,
   "long": "parkrun Wroc\u0142aw",
@@ -28991,7 +28991,7 @@
  "wynyardwoodland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-15",
+  "last_tried": "2026-12-24",
   "lat": 54.612497,
   "lon": -1.378363,
   "long": "Wynyard Woodland parkrun",
@@ -29304,7 +29304,7 @@
  "zalewborki": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-13",
+  "last_tried": "2026-12-24",
   "lat": 51.393944,
   "lon": 21.116701,
   "long": "parkrun Zalew Borki",
