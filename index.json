@@ -1086,7 +1086,7 @@
  "bahnstadtpromenade": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.401453,
   "lon": 8.664843,
   "long": "Bahnstadt Promenade parkrun",
@@ -2499,7 +2499,7 @@
  "bloniekrotoszyn": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.6993,
   "lon": 17.452954,
   "long": "parkrun B\u0142onie, Krotoszyn",
@@ -5808,7 +5808,7 @@
  "corkharbourgreenwaycarrigaline": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.811322,
   "lon": -8.370587,
   "long": "Cork Harbour Greenway parkrun, Carrigaline",
@@ -7201,7 +7201,7 @@
  "dungarvangreenway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.100642,
   "lon": -7.563808,
   "long": "Dungarvan Greenway parkrun",
@@ -7527,7 +7527,7 @@
  "ebenberg": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.183932,
   "lon": 8.120962,
   "long": "Ebenberg parkrun",
@@ -7887,7 +7887,7 @@
  "elsenzufer": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.139229,
   "lon": 8.918972,
   "long": "Elsenzufer parkrun",
@@ -8767,7 +8767,7 @@
  "fortvwlochy": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.195277,
   "lon": 20.91495,
   "long": "parkrun Fort V W\u0142ochy",
@@ -9497,7 +9497,7 @@
  "glogow": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.656428,
   "lon": 16.089986,
   "long": "parkrun G\u0142og\u00f3w",
@@ -9725,7 +9725,7 @@
  "gostyn": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.884368,
   "lon": 16.992853,
   "long": "parkrun Gosty\u0144",
@@ -10131,7 +10131,7 @@
  "grodziskmazowiecki": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.101019,
   "lon": 20.63864,
   "long": "parkrun Grodzisk Mazowiecki",
@@ -11410,7 +11410,7 @@
  "hiroshimastadiumpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 34.401449,
   "lon": 132.452551,
   "long": "Hiroshima Stadium Park parkrun",
@@ -11520,7 +11520,7 @@
  "hofgarten": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.197989,
   "lon": 9.506624,
   "long": "Hofgarten parkrun",
@@ -11556,7 +11556,7 @@
  "hokitikariver": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -42.719698,
   "lon": 170.960419,
   "long": "Hokitika River parkrun",
@@ -12600,7 +12600,7 @@
  "kalisz": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.75628,
   "lon": 18.100242,
   "long": "parkrun Kalisz",
@@ -13031,7 +13031,7 @@
  "kiellinie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 54.334616,
   "lon": 10.153703,
   "long": "Kiellinie parkrun",
@@ -13455,7 +13455,7 @@
  "koscian": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.093343,
   "lon": 16.638064,
   "long": "parkrun Ko\u015bcian",
@@ -13624,7 +13624,7 @@
  "kurtschumacherpromenade": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.778058,
   "lon": 9.931715,
   "long": "Kurt-Schumacher-Promenade parkrun",
@@ -13924,7 +13924,7 @@
  "landesgartenschaupark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.289125,
   "lon": 11.455953,
   "long": "Landesgartenschau Park parkrun",
@@ -14091,7 +14091,7 @@
  "laslagiewnicki": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.824704,
   "lon": 19.472638,
   "long": "parkrun Las \u0141agiewnicki",
@@ -14103,7 +14103,7 @@
  "lasmalcanow": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.149747,
   "lon": 21.385804,
   "long": "parkrun Las Malcan\u00f3w",
@@ -14307,7 +14307,7 @@
  "leinpfad": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.442756,
   "lon": 6.634672,
   "long": "Leinpfad parkrun",
@@ -14319,7 +14319,7 @@
  "leszno": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.851061,
   "lon": 16.619139,
   "long": "parkrun Leszno",
@@ -14839,7 +14839,7 @@
  "lodz": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.752244,
   "lon": 19.441498,
   "long": "parkrun \u0141\u00f3d\u017a",
@@ -15574,7 +15574,7 @@
  "mangerebridge": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -36.937539,
   "lon": 174.787717,
   "long": "M\u0101ngere Bridge parkrun",
@@ -16007,7 +16007,7 @@
  "mattheiserweiher": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.734621,
   "lon": 6.641721,
   "long": "Mattheiser Weiher parkrun",
@@ -17627,7 +17627,7 @@
  "neckarau": {
   "built_by": "v0.10.0",
   "distance_m": 5439,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.448503,
   "lon": 8.453797,
   "long": "Neckarau parkrun",
@@ -18624,7 +18624,7 @@
  "okurakaigankoen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 34.642379,
   "lon": 135.008025,
   "long": "Okura kaigan koen parkrun",
@@ -19474,7 +19474,7 @@
  "parkmiejskilowicz": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.10956,
   "lon": 19.940267,
   "long": "parkrun Park Miejski, \u0141owicz",
@@ -19560,7 +19560,7 @@
  "parkradolinskich": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.975893,
   "lon": 17.503069,
   "long": "parkrun Park Radoli\u0144skich",
@@ -20279,7 +20279,7 @@
  "polemokotowskie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.211555,
   "lon": 20.996041,
   "long": "parkrun Pole Mokotowskie",
@@ -20761,7 +20761,7 @@
  "prestelsee": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.174065,
   "lon": 8.49073,
   "long": "Prestelsee parkrun",
@@ -21484,7 +21484,7 @@
  "rhodes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-25",
+  "last_tried": "2026-12-26",
   "lat": -33.847462,
   "lon": 151.081803,
   "long": "Rhodes parkrun",
@@ -22745,7 +22745,7 @@
  "schoenbusch": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.954444,
   "lon": 9.10789,
   "long": "Sch\u00f6nbusch parkrun",
@@ -22876,7 +22876,7 @@
  "seewoog": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.459034,
   "lon": 7.565463,
   "long": "Seewoog parkrun",
@@ -23499,7 +23499,7 @@
  "skierniewice": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.965214,
   "lon": 20.140672,
   "long": "parkrun Skierniewice",
@@ -23523,7 +23523,7 @@
  "skipton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-25",
+  "last_tried": "2026-12-26",
   "lat": 53.961331,
   "lon": -2.030004,
   "long": "Skipton parkrun",
@@ -23535,7 +23535,7 @@
  "skorzec": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.106618,
   "lon": 22.117544,
   "long": "parkrun Sk\u00f3rzec",
@@ -23906,7 +23906,7 @@
  "speyerleinpfad": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.31512,
   "lon": 8.452175,
   "long": "Speyer Leinpfad parkrun",
@@ -24059,7 +24059,7 @@
  "stadsparksittard": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-25",
+  "last_tried": "2026-12-26",
   "lat": 50.989588,
   "lon": 5.863624,
   "long": "Stadspark parkrun, Sittard",
@@ -24071,7 +24071,7 @@
  "stadtpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.47441,
   "lon": 10.99843,
   "long": "Stadtpark parkrun",
@@ -24948,7 +24948,7 @@
  "szubiankizagorow": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.164015,
   "lon": 17.879627,
   "long": "parkrun Szubianki, Zag\u00f3r\u00f3w",
@@ -25475,7 +25475,7 @@
  "theisendammen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 63.419314,
   "lon": 10.343682,
   "long": "Theisendammen parkrun",
@@ -26038,7 +26038,7 @@
  "toyen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-25",
+  "last_tried": "2026-12-26",
   "lat": 59.919427,
   "lon": 10.77791,
   "long": "T\u00f8yen parkrun",
@@ -27170,7 +27170,7 @@
  "waitangiforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -35.25374,
   "lon": 174.068961,
   "long": "Waitangi Forest parkrun",
@@ -27493,7 +27493,7 @@
  "warszawaursynow": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.135633,
   "lon": 21.063039,
   "long": "parkrun Warszawa-Ursyn\u00f3w",
@@ -27841,7 +27841,7 @@
  "wertwiesen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.131341,
   "lon": 9.201216,
   "long": "Wertwiesen parkrun",
@@ -28642,7 +28642,7 @@
  "woehrdersee": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 49.453442,
   "lon": 11.099892,
   "long": "W\u00f6hrder See parkrun",
@@ -29340,7 +29340,7 @@
  "zalewzyrardowski": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 52.037199,
   "lon": 20.450379,
   "long": "parkrun Zalew \u017byrardowski",
@@ -29436,7 +29436,7 @@
  "zielonagora": {
   "built_by": "v0.10.0",
   "distance_m": 6197,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.954022,
   "lon": 15.532438,
   "long": "parkrun Zielona G\u00f3ra",
@@ -29518,7 +29518,7 @@
  "zuiderparkrotterdam": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 51.879237,
   "lon": 4.487687,
   "long": "Zuiderpark parkrun, Rotterdam",
