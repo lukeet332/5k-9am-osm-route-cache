@@ -1422,7 +1422,7 @@
  "bartleypark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.914371,
   "lon": -1.509865,
   "long": "Bartley Park parkrun",
@@ -1542,7 +1542,7 @@
  "bayeastgarden": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 1.294155,
   "lon": 103.866771,
   "long": "Bay East Garden parkrun",
@@ -1741,7 +1741,7 @@
  "bedokreservoir": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 1.33932,
   "lon": 103.923257,
   "long": "Bedok Reservoir parkrun",
@@ -1957,7 +1957,7 @@
  "benguelacove": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.346162,
   "lon": 19.132696,
   "long": "Benguela Cove parkrun",
@@ -2089,7 +2089,7 @@
  "bettysbay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.351851,
   "lon": 18.926615,
   "long": "Betty\u2019s Bay parkrun",
@@ -2330,7 +2330,7 @@
  "bishan": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 1.360729,
   "lon": 103.850291,
   "long": "Bishan parkrun",
@@ -2607,7 +2607,7 @@
  "bongamereserve": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.18203,
   "lon": 21.752808,
   "long": "Bon Game Reserve parkrun",
@@ -2966,7 +2966,7 @@
  "bredasdorp": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.533186,
   "lon": 20.028241,
   "long": "Bredasdorp parkrun",
@@ -3814,7 +3814,7 @@
  "caledongolfcourse": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.235934,
   "lon": 19.433708,
   "long": "Caledon Golf Course parkrun",
@@ -4033,7 +4033,7 @@
  "capeagulhas": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.820522,
   "lon": 20.028127,
   "long": "Cape Agulhas parkrun",
@@ -5582,7 +5582,7 @@
  "comptonabbasairfield": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.96661,
   "lon": -2.157045,
   "long": "Compton Abbas Airfield parkrun",
@@ -6178,7 +6178,7 @@
  "curromosselbayschool": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.192672,
   "lon": 22.110286,
   "long": "Curro Mossel Bay School parkrun",
@@ -7395,7 +7395,7 @@
  "eastcoastpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 1.294954,
   "lon": 103.893129,
   "long": "East Coast Park parkrun",
@@ -7467,7 +7467,7 @@
  "eastleigh": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.971433,
   "lon": -1.374032,
   "long": "Eastleigh parkrun",
@@ -7599,7 +7599,7 @@
  "edenbrookcountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 51.280199,
   "lon": -0.867088,
   "long": "Edenbrook Country parkrun",
@@ -8200,7 +8200,7 @@
  "faktoria": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 54.253727,
   "lon": 18.630825,
   "long": "parkrun Faktoria",
@@ -8490,7 +8490,7 @@
  "fishhoek": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.120577,
   "lon": 18.398581,
   "long": "Fish Hoek parkrun",
@@ -8514,7 +8514,7 @@
  "fivearches": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 51.292354,
   "lon": -2.452787,
   "long": "Five Arches parkrun",
@@ -8671,7 +8671,7 @@
  "fordingbridgerecreationground": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.925328,
   "lon": -1.789641,
   "long": "Fordingbridge Recreation Ground parkrun",
@@ -9197,7 +9197,7 @@
  "gdansk": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 54.41428,
   "lon": 18.6017,
   "long": "parkrun Gda\u0144sk",
@@ -9209,7 +9209,7 @@
  "gdanskpoludnie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 54.316715,
   "lon": 18.576999,
   "long": "parkrun Gda\u0144sk-Po\u0142udnie",
@@ -9221,7 +9221,7 @@
  "gdynia": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 54.502632,
   "lon": 18.558699,
   "long": "parkrun Gdynia",
@@ -10166,7 +10166,7 @@
  "groeneweide": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.589826,
   "lon": 19.404299,
   "long": "Groeneweide parkrun",
@@ -10739,7 +10739,7 @@
  "hartenboschvillage": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.112649,
   "lon": 22.106174,
   "long": "Hart & Bosch Village parkrun",
@@ -11170,7 +11170,7 @@
  "hermanus": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.397417,
   "lon": 19.215074,
   "long": "Hermanus parkrun",
@@ -11687,7 +11687,7 @@
  "hopkinsland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.392084,
   "lon": 20.838376,
   "long": "Hopkins Land parkrun",
@@ -11978,7 +11978,7 @@
  "impeywalkknightshayes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.92781,
   "lon": -3.477466,
   "long": "Impey Walk Knightshayes parkrun",
@@ -12157,7 +12157,7 @@
  "itchenvalleycountry": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.944849,
   "lon": -1.341722,
   "long": "Itchen Valley Country parkrun",
@@ -13395,7 +13395,7 @@
  "knysna": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.045911,
   "lon": 23.06934,
   "long": "Knysna parkrun",
@@ -15393,7 +15393,7 @@
  "maidstoneriverpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 51.29641,
   "lon": 0.507689,
   "long": "Maidstone River Park parkrun",
@@ -15478,7 +15478,7 @@
  "mallingrec": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.880478,
   "lon": 0.011973,
   "long": "Malling Rec parkrun",
@@ -16285,7 +16285,7 @@
  "meonvalleytrailwickham": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.904574,
   "lon": -1.182258,
   "long": "Meon Valley Trail parkrun, Wickham",
@@ -17018,7 +17018,7 @@
  "motepark": {
   "built_by": "v0.10.0",
   "distance_m": 6258,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 51.269539,
   "lon": 0.541967,
   "long": "Mote Park parkrun",
@@ -19512,7 +19512,7 @@
  "parkmiejskiwejherowo": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 54.598679,
   "lon": 18.235979,
   "long": "parkrun Park Miejski, Wejherowo",
@@ -22301,7 +22301,7 @@
  "rumia": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 54.574728,
   "lon": 18.395666,
   "long": "parkrun Rumia",
@@ -22337,7 +22337,7 @@
  "rushmoor": {
   "built_by": "v0.10.0",
   "distance_m": 6578,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 51.265798,
   "lon": -0.755847,
   "long": "Rushmoor parkrun",
@@ -23044,7 +23044,7 @@
  "sharphamroadplayingfields": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 51.279496,
   "lon": -2.793181,
   "long": "Sharpham Road Playing Fields parkrun",
@@ -23668,7 +23668,7 @@
  "southampton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.923624,
   "lon": -1.407766,
   "long": "Southampton parkrun",
@@ -24299,7 +24299,7 @@
  "stfrancis": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.162285,
   "lon": 24.815401,
   "long": "St Francis parkrun",
@@ -24347,7 +24347,7 @@
  "stilbaaiwestbeach": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.383798,
   "lon": 21.422696,
   "long": "Stilbaai West Beach parkrun",
@@ -25032,7 +25032,7 @@
  "tamarlakes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.879837,
   "lon": -4.433418,
   "long": "Tamar Lakes parkrun",
@@ -26362,7 +26362,7 @@
  "uckfield": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.977857,
   "lon": 0.11306,
   "long": "Uckfield parkrun",
@@ -27913,7 +27913,7 @@
  "westcoastpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 1.297454,
   "lon": 103.762915,
   "long": "West Coast Park parkrun",
@@ -28198,7 +28198,7 @@
  "whiteley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-18",
+  "last_tried": "2026-12-26",
   "lat": 50.884669,
   "lon": -1.250819,
   "long": "Whiteley parkrun",
@@ -29026,7 +29026,7 @@
  "wzniesienieosowy": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": 54.435529,
   "lon": 18.472494,
   "long": "parkrun Wzniesienie Osowy",
@@ -29364,7 +29364,7 @@
  "zandvlei": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-17",
+  "last_tried": "2026-12-26",
   "lat": -34.098764,
   "lon": 18.469422,
   "long": "Zandvlei parkrun",
