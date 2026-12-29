@@ -1026,7 +1026,7 @@
  "avondaleforest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.908152,
   "lon": -6.225626,
   "long": "Avondale Forest parkrun",
@@ -1170,7 +1170,7 @@
  "ballincollig": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 51.891833,
   "lon": -8.605349,
   "long": "Ballincollig parkrun",
@@ -4165,7 +4165,7 @@
  "carlowtown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.838536,
   "lon": -6.93414,
   "long": "Carlow Town parkrun",
@@ -4177,7 +4177,7 @@
  "carnivalcity": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.257116,
   "lon": 28.312658,
   "long": "Carnival City parkrun",
@@ -5111,7 +5111,7 @@
  "clarisford": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.796642,
   "lon": -8.441796,
   "long": "Clarisford parkrun",
@@ -5267,7 +5267,7 @@
  "clonmel": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.352179,
   "lon": -7.694956,
   "long": "Clonmel parkrun",
@@ -7803,7 +7803,7 @@
  "eldoradopark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.298306,
   "lon": 27.8918,
   "long": "Eldorado Park parkrun",
@@ -7971,7 +7971,7 @@
  "ennerdalestadium": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.401835,
   "lon": 27.831154,
   "long": "Ennerdale Stadium parkrun",
@@ -8358,7 +8358,7 @@
  "fenitgreenway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.27694,
   "lon": -9.864883,
   "long": "Fenit Greenway parkrun",
@@ -8382,7 +8382,7 @@
  "ferryvale": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.42512,
   "lon": 28.481447,
   "long": "Ferryvale parkrun",
@@ -8418,7 +8418,7 @@
  "fethardtown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.470288,
   "lon": -7.696725,
   "long": "Fethard Town parkrun",
@@ -9449,7 +9449,7 @@
  "glengarriff": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 51.755548,
   "lon": -9.566904,
   "long": "Glengarriff parkrun",
@@ -9473,7 +9473,7 @@
  "glenriver": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 51.912716,
   "lon": -8.455532,
   "long": "Glen River parkrun",
@@ -9689,7 +9689,7 @@
  "gorey": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.680041,
   "lon": -6.299324,
   "long": "Gorey parkrun",
@@ -11953,7 +11953,7 @@
  "illaunmanagh": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.700096,
   "lon": -8.873242,
   "long": "Illaunmanagh parkrun",
@@ -11989,7 +11989,7 @@
  "inchbeach": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.137776,
   "lon": -9.977697,
   "long": "Inch Beach parkrun",
@@ -13054,7 +13054,7 @@
  "kilkenny": {
   "built_by": "v0.10.0",
   "distance_m": 5935,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.648977,
   "lon": -7.245307,
   "long": "Kilkenny parkrun",
@@ -13089,7 +13089,7 @@
  "killarneyhouse": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.057309,
   "lon": -9.516537,
   "long": "Killarney House parkrun",
@@ -13359,7 +13359,7 @@
  "knockanacreewoods": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.954397,
   "lon": -8.040969,
   "long": "Knockanacree Woods parkrun",
@@ -13647,7 +13647,7 @@
  "kwanele": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.377953,
   "lon": 28.148387,
   "long": "Kwanele parkrun",
@@ -14258,7 +14258,7 @@
  "leesroad": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.863938,
   "lon": -9.003332,
   "long": "Lees Road parkrun",
@@ -14496,7 +14496,7 @@
  "limerick": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.675635,
   "lon": -8.582395,
   "long": "Limerick parkrun",
@@ -14605,7 +14605,7 @@
  "listowel": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.443179,
   "lon": -9.479681,
   "long": "Listowel parkrun",
@@ -15355,7 +15355,7 @@
  "macroomcastledemesne": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 51.904698,
   "lon": -8.962054,
   "long": "Macroom Castle Demesne parkrun",
@@ -15488,7 +15488,7 @@
  "mallowcastle": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.134517,
   "lon": -8.637864,
   "long": "Mallow Castle parkrun",
@@ -15668,7 +15668,7 @@
  "mapetla": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.271531,
   "lon": 27.838264,
   "long": "Mapetla parkrun",
@@ -16078,7 +16078,7 @@
  "mbabane": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.318875,
   "lon": 31.144017,
   "long": "Mbabane parkrun",
@@ -16355,7 +16355,7 @@
  "meyersfarm": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.267929,
   "lon": 28.094768,
   "long": "Meyers Farm parkrun",
@@ -16391,7 +16391,7 @@
  "midletongreenway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 51.921387,
   "lon": -8.174868,
   "long": "Midleton Greenway parkrun",
@@ -16668,7 +16668,7 @@
  "miyagawaloveriverkoen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 34.502486,
   "lon": 136.687226,
   "long": "Miyagawa Love River koen parkrun",
@@ -16729,7 +16729,7 @@
  "mofolo": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.243398,
   "lon": 27.888986,
   "long": "Mofolo parkrun",
@@ -17327,7 +17327,7 @@
  "mungret": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.632016,
   "lon": -8.681348,
   "long": "Mungret parkrun",
@@ -17732,7 +17732,7 @@
  "newcastlewest": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.450747,
   "lon": -9.06854,
   "long": "Newcastle West parkrun",
@@ -17792,7 +17792,7 @@
  "newross": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.316359,
   "lon": -6.928439,
   "long": "New Ross parkrun",
@@ -21580,7 +21580,7 @@
  "rietvlei": {
   "built_by": "v0.10.0",
   "distance_m": 5988,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.31107,
   "lon": 28.079971,
   "long": "Rietvlei parkrun, JHB South",
@@ -21976,7 +21976,7 @@
  "rondebult": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.292837,
   "lon": 28.223376,
   "long": "Rondebult parkrun",
@@ -22049,7 +22049,7 @@
  "roselenasia": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.317592,
   "lon": 27.84864,
   "long": "Rose parkrun, Lenasia",
@@ -22958,7 +22958,7 @@
  "setuarena": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.251535,
   "lon": -7.178233,
   "long": "SETU Arena parkrun",
@@ -25269,7 +25269,7 @@
  "templemore": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.798741,
   "lon": -7.839498,
   "long": "Templemore parkrun",
@@ -26048,7 +26048,7 @@
  "tralee": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.266242,
   "lon": -9.705376,
   "long": "Tralee parkrun",
@@ -26060,7 +26060,7 @@
  "tramore": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.159283,
   "lon": -7.141892,
   "long": "Tramore parkrun, Waterford",
@@ -26072,7 +26072,7 @@
  "tramorevalley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 51.877221,
   "lon": -8.456427,
   "long": "Tramore Valley parkrun, Cork",
@@ -26192,7 +26192,7 @@
  "tsakanewetlands": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": -26.348586,
   "lon": 28.371085,
   "long": "Tsakane Wetlands parkrun",
@@ -26264,7 +26264,7 @@
  "tullow": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.794943,
   "lon": -6.660345,
   "long": "Tullow parkrun",
@@ -26795,7 +26795,7 @@
  "vandeleur": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.636121,
   "lon": -9.472935,
   "long": "Vandeleur parkrun",
@@ -28043,7 +28043,7 @@
  "wexfordracecourse": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-20",
+  "last_tried": "2026-12-29",
   "lat": 52.337798,
   "lon": -6.488119,
   "long": "Wexford Racecourse parkrun",
