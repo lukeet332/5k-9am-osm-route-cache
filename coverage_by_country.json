@@ -1,5 +1,5 @@
 {
- "world_total": 2439,
+ "world_total": 2440,
  "world_mapped": 168,
  "countries": [
   {
@@ -39,16 +39,16 @@
    "mapped": 0
   },
   {
+   "code": 65,
+   "name": "New Zealand",
+   "total": 84,
+   "mapped": 1
+  },
+  {
    "code": 32,
    "name": "Germany",
    "total": 84,
    "mapped": 3
-  },
-  {
-   "code": 65,
-   "name": "New Zealand",
-   "total": 83,
-   "mapped": 1
   },
   {
    "code": 14,
