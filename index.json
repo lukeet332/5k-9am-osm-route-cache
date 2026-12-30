@@ -857,7 +857,7 @@
  "athlonersc": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.428665,
   "lon": -7.922188,
   "long": "Athlone RSC parkrun",
@@ -1206,7 +1206,7 @@
  "ballymount": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.309692,
   "lon": -6.373278,
   "long": "Ballymount parkrun",
@@ -2017,7 +2017,7 @@
  "berrinba": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.665606,
   "lon": 153.077193,
   "long": "Berrinba parkrun",
@@ -2631,7 +2631,7 @@
  "borrisokanetown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 52.998198,
   "lon": -8.132919,
   "long": "Borrisokane Town parkrun",
@@ -3026,7 +3026,7 @@
  "brickfields": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.331707,
   "lon": -6.310669,
   "long": "Brickfields parkrun",
@@ -3706,7 +3706,7 @@
  "bushydublin": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.298951,
   "lon": -6.296455,
   "long": "Bushy parkrun, Dublin",
@@ -3766,7 +3766,7 @@
  "cabinteely": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.26137,
   "lon": -6.158811,
   "long": "Cabinteely parkrun",
@@ -3802,7 +3802,7 @@
  "calamvale": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.620775,
   "lon": 153.039287,
   "long": "Calamvale parkrun",
@@ -5712,7 +5712,7 @@
  "coole": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.093422,
   "lon": -8.838605,
   "long": "Coole parkrun",
@@ -5796,7 +5796,7 @@
  "corkagh": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.315227,
   "lon": -6.410276,
   "long": "Corkagh parkrun",
@@ -6829,7 +6829,7 @@
  "doddervalley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.27877,
   "lon": -6.35667,
   "long": "Dodder Valley parkrun",
@@ -7551,7 +7551,7 @@
  "eccoripley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.681056,
   "lon": 152.80014,
   "long": "Ecco Ripley parkrun",
@@ -8188,7 +8188,7 @@
  "fairview": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.363864,
   "lon": -6.228896,
   "long": "Fairview parkrun",
@@ -8297,7 +8297,7 @@
  "fathercollins": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.405158,
   "lon": -6.16021,
   "long": "Father Collins parkrun",
@@ -8683,7 +8683,7 @@
  "forestlake": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.61964,
   "lon": 152.967745,
   "long": "Forest Lake parkrun",
@@ -10107,7 +10107,7 @@
  "griffeen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.343685,
   "lon": -6.445112,
   "long": "Griffeen parkrun",
@@ -10762,7 +10762,7 @@
  "hartstown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.395076,
   "lon": -6.415828,
   "long": "Hartstown parkrun",
@@ -12025,7 +12025,7 @@
  "inismeain": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.086057,
   "lon": -9.58935,
   "long": "Inis Me\u00e1in parkrun",
@@ -12097,7 +12097,7 @@
  "ipswichqld": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.625421,
   "lon": 152.764292,
   "long": "Ipswich QLD parkrun",
@@ -13371,7 +13371,7 @@
  "knocknacarra": {
   "built_by": "v0.10.0",
   "distance_m": 5426,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.265061,
   "lon": -9.134823,
   "long": "Knocknacarra parkrun",
@@ -15427,7 +15427,7 @@
  "malahide": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.444487,
   "lon": -6.162729,
   "long": "Malahide parkrun",
@@ -15861,7 +15861,7 @@
  "marlay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.27689,
   "lon": -6.271777,
   "long": "Marlay parkrun",
@@ -16114,7 +16114,7 @@
  "meadowbrook": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.673493,
   "lon": 153.155785,
   "long": "Meadowbrook parkrun",
@@ -17147,7 +17147,7 @@
  "mountlucas": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.281689,
   "lon": -7.206523,
   "long": "Mountlucas parkrun",
@@ -17411,7 +17411,7 @@
  "naas": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.220327,
   "lon": -6.644948,
   "long": "Naas parkrun",
@@ -18874,7 +18874,7 @@
  "oranmore": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.246377,
   "lon": -8.959767,
   "long": "Oranmore parkrun",
@@ -19076,7 +19076,7 @@
  "oughterard": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.428361,
   "lon": -9.315907,
   "long": "Oughterard parkrun",
@@ -19244,7 +19244,7 @@
  "pallara": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.609314,
   "lon": 153.011071,
   "long": "Pallara parkrun",
@@ -20422,7 +20422,7 @@
  "poolbeg": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.337026,
   "lon": -6.210301,
   "long": "Poolbeg parkrun",
@@ -20470,7 +20470,7 @@
  "poppintree": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.398403,
   "lon": -6.286613,
   "long": "Poppintree parkrun",
@@ -20567,7 +20567,7 @@
  "porterstown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.370116,
   "lon": -6.402238,
   "long": "Porterstown parkrun",
@@ -20711,7 +20711,7 @@
  "portumna": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.082436,
   "lon": -8.241043,
   "long": "Portumna parkrun",
@@ -21299,7 +21299,7 @@
  "redlandbay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.614582,
   "lon": 153.307539,
   "long": "Redland Bay parkrun",
@@ -21820,7 +21820,7 @@
  "robelledomain": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.680012,
   "lon": 152.903883,
   "long": "Robelle Domain parkrun",
@@ -22229,7 +22229,7 @@
  "royalcanalkilcock": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.400501,
   "lon": -6.670893,
   "long": "Royal Canal parkrun, Kilcock",
@@ -22346,7 +22346,7 @@
  "russborough": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.141736,
   "lon": -6.56763,
   "long": "Russborough parkrun",
@@ -23018,7 +23018,7 @@
  "shanganagh": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.227908,
   "lon": -6.114882,
   "long": "Shanganagh parkrun",
@@ -23952,7 +23952,7 @@
  "sportirelandcampus": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.392563,
   "lon": -6.357092,
   "long": "Sport Ireland Campus parkrun",
@@ -24177,7 +24177,7 @@
  "stannes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.371179,
   "lon": -6.174574,
   "long": "St Anne\u2019s parkrun",
@@ -25449,7 +25449,7 @@
  "thegrandcanalway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.2784,
   "lon": -7.4862,
   "long": "The Grand Canal Way parkrun, Tullamore",
@@ -25846,7 +25846,7 @@
  "tolkavalley": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.378396,
   "lon": -6.297293,
   "long": "Tolka Valley parkrun",
@@ -26300,7 +26300,7 @@
  "tymon": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.295314,
   "lon": -6.3282,
   "long": "Tymon parkrun",
@@ -26481,7 +26481,7 @@
  "universityofgalway": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.291747,
   "lon": -9.07094,
   "long": "University of Galway parkrun",
@@ -26891,7 +26891,7 @@
  "vicarstown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.056008,
   "lon": -7.083459,
   "long": "Vicarstown parkrun",
@@ -27635,7 +27635,7 @@
  "waterstown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": 53.358719,
   "lon": -6.370558,
   "long": "Waterstown parkrun",
@@ -28245,7 +28245,7 @@
  "whiterock": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-21",
+  "last_tried": "2026-12-30",
   "lat": -27.676652,
   "lon": 152.849745,
   "long": "White Rock parkrun",
