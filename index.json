@@ -785,7 +785,7 @@
  "ashgrove": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.442334,
   "lon": 152.972975,
   "long": "Ashgrove parkrun",
@@ -1326,7 +1326,7 @@
  "baringa": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -26.806829,
   "lon": 153.080945,
   "long": "Baringa parkrun",
@@ -2318,7 +2318,7 @@
  "birtinyaisland": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -26.74229,
   "lon": 153.120471,
   "long": "Birtinya Island parkrun",
@@ -3134,7 +3134,7 @@
  "brisbanevalleyrailtrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -26.882628,
   "lon": 152.102115,
   "long": "Brisbane Valley Rail Trail parkrun, Blackbutt",
@@ -3503,7 +3503,7 @@
  "buncrana": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 55.132338,
   "lon": -7.462667,
   "long": "Buncrana parkrun",
@@ -3527,7 +3527,7 @@
  "bundoranpromenade": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 54.479142,
   "lon": -8.28139,
   "long": "Bundoran Promenade parkrun",
@@ -3551,7 +3551,7 @@
  "bunyaville": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.377306,
   "lon": 152.949138,
   "long": "Bunyaville parkrun",
@@ -4057,7 +4057,7 @@
  "capestonelake": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.233548,
   "lon": 153.039406,
   "long": "Capestone Lake parkrun",
@@ -4438,7 +4438,7 @@
  "centrallakes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.07755,
   "lon": 152.973187,
   "long": "Central Lakes parkrun",
@@ -4582,7 +4582,7 @@
  "charleyscreek": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -26.736553,
   "lon": 150.623683,
   "long": "Charleys Creek parkrun",
@@ -4703,7 +4703,7 @@
  "chermside": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.37896,
   "lon": 153.033507,
   "long": "Chermside parkrun",
@@ -5820,7 +5820,7 @@
  "cormorantbay": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.401736,
   "lon": 152.622246,
   "long": "Cormorant Bay parkrun",
@@ -6298,7 +6298,7 @@
  "dalby": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.188036,
   "lon": 151.262339,
   "long": "Dalby parkrun",
@@ -7213,7 +7213,7 @@
  "dungloe": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 54.952769,
   "lon": -8.348957,
   "long": "Dungloe parkrun",
@@ -8875,7 +8875,7 @@
  "fredericiavold": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 55.569412,
   "lon": 9.75774,
   "long": "Fredericia Vold parkrun",
@@ -9425,7 +9425,7 @@
  "glasshousemountainsconservation": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -26.986817,
   "lon": 152.823678,
   "long": "Glass House Mountains Conservation parkrun",
@@ -9437,7 +9437,7 @@
  "glenfarnewood": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 54.287475,
   "lon": -7.986112,
   "long": "Glenfarne Wood parkrun",
@@ -9580,7 +9580,7 @@
  "goldenbeach": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -26.829014,
   "lon": 153.120795,
   "long": "Golden Beach parkrun",
@@ -10666,7 +10666,7 @@
  "harmonyboulevard": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -26.738409,
   "lon": 153.059891,
   "long": "Harmony Boulevard parkrun",
@@ -10678,7 +10678,7 @@
  "harrisavenue": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.171876,
   "lon": 152.94537,
   "long": "Harris Avenue parkrun",
@@ -11277,7 +11277,7 @@
  "highfields": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.446059,
   "lon": 151.968834,
   "long": "Highfields parkrun",
@@ -12838,7 +12838,7 @@
  "kedron": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.406927,
   "lon": 153.046297,
   "long": "Kedron parkrun",
@@ -12874,7 +12874,7 @@
  "kelvingrove": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.441334,
   "lon": 153.009807,
   "long": "Kelvin Grove parkrun",
@@ -14354,7 +14354,7 @@
  "letterkenny": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 54.959034,
   "lon": -7.729891,
   "long": "Letterkenny parkrun",
@@ -14983,7 +14983,7 @@
  "lota": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.468558,
   "lon": 153.193225,
   "long": "Lota parkrun",
@@ -15452,7 +15452,7 @@
  "malenytrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -26.760218,
   "lon": 152.860806,
   "long": "Maleny Trail parkrun",
@@ -16644,7 +16644,7 @@
  "mitchelton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.404423,
   "lon": 152.979298,
   "long": "Mitchelton parkrun",
@@ -16776,7 +16776,7 @@
  "monaghantown": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 54.230083,
   "lon": -6.99626,
   "long": "Monaghan Town parkrun",
@@ -17517,7 +17517,7 @@
  "narinbeach": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 54.839814,
   "lon": -8.448642,
   "long": "Narin Beach parkrun",
@@ -18141,7 +18141,7 @@
  "northharbour": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.106368,
   "lon": 152.998427,
   "long": "North Harbour parkrun",
@@ -18153,7 +18153,7 @@
  "northlakes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.23669,
   "lon": 153.020729,
   "long": "North Lakes parkrun",
@@ -18358,7 +18358,7 @@
  "oakey": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.429333,
   "lon": 151.720815,
   "long": "Oakey parkrun",
@@ -18658,7 +18658,7 @@
  "oldeskrailwaystation": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.241567,
   "lon": 152.41977,
   "long": "Old Esk Railway Station parkrun",
@@ -19952,7 +19952,7 @@
  "petrie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.273406,
   "lon": 152.974425,
   "long": "Petrie parkrun",
@@ -21263,7 +21263,7 @@
  "redcliffe": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.235456,
   "lon": 153.114827,
   "long": "Redcliffe parkrun",
@@ -21482,7 +21482,7 @@
  "rhodes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-30",
+  "last_tried": "2026-12-31",
   "lat": -33.847462,
   "lon": 151.081803,
   "long": "Rhodes parkrun",
@@ -22550,7 +22550,7 @@
  "samfordparklands": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.356315,
   "lon": 152.88284,
   "long": "Samford Parklands parkrun",
@@ -22574,7 +22574,7 @@
  "sandgate": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.311291,
   "lon": 153.068234,
   "long": "Sandgate parkrun",
@@ -22731,7 +22731,7 @@
  "schlossrheydt": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 51.180149,
   "lon": 6.483217,
   "long": "Schloss Rheydt parkrun",
@@ -23521,7 +23521,7 @@
  "skipton": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-30",
+  "last_tried": "2026-12-31",
   "lat": 53.961331,
   "lon": -2.030004,
   "long": "Skipton parkrun",
@@ -23557,7 +23557,7 @@
  "sligo": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 54.265977,
   "lon": -8.452828,
   "long": "Sligo parkrun",
@@ -24034,7 +24034,7 @@
  "sskoopatrail": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.065817,
   "lon": 153.145072,
   "long": "S.S. Koopa Trail parkrun",
@@ -24057,7 +24057,7 @@
  "stadsparksittard": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-30",
+  "last_tried": "2026-12-31",
   "lat": 50.989588,
   "lon": 5.863624,
   "long": "Stadspark parkrun, Sittard",
@@ -24105,7 +24105,7 @@
  "stadtparkrotehorn": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": 52.116691,
   "lon": 11.639058,
   "long": "Stadtpark Rotehorn parkrun",
@@ -24764,7 +24764,7 @@
  "suratmemorialpark": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.150931,
   "lon": 149.069512,
   "long": "Surat Memorial Park parkrun",
@@ -26036,7 +26036,7 @@
  "toyen": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-30",
+  "last_tried": "2026-12-31",
   "lat": 59.919427,
   "lon": 10.77791,
   "long": "T\u00f8yen parkrun",
@@ -27383,7 +27383,7 @@
  "warnerlakes": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.306906,
   "lon": 152.955385,
   "long": "Warner Lakes parkrun",
@@ -28964,7 +28964,7 @@
  "wynnum": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.442933,
   "lon": 153.177898,
   "long": "Wynnum parkrun",
@@ -29229,7 +29229,7 @@
  "yowie": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -26.947949,
   "lon": 152.562585,
   "long": "Yowie parkrun",
@@ -29457,7 +29457,7 @@
  "zillmere": {
   "built_by": "v0.10.0",
   "distance_m": null,
-  "last_tried": "2026-12-22",
+  "last_tried": "2026-12-31",
   "lat": -27.361066,
   "lon": 153.041015,
   "long": "Zillmere parkrun",
