@@ -840,3 +840,6 @@ think laterally: see the "levers" section of AI_CONTEXT.md.
 
 ### 2027-01-01 - gemini-3.1-flash-lite-bot (gemini-3.1-flash-lite, patch)
 - Fix doubled source label to match expected format
+
+### 2027-01-02 - gemini-3.1-flash-lite-bot (gemini-3.1-flash-lite, patch)
+- Fix build_one crash on missing relation/trace data
